@@ -68,6 +68,7 @@
 | **Midterm · បញ្ជរបណ្ណាល័យសាកលវិទ្យាល័យ** | សប្ដាហ៍ទី 4 · វគ្គទី 3 | [ព័ត៌មាន និង PIN](MIDTERM.md) | [PDF](/slides/km/Midterm_Brief.pdf) | [🔒 បើកដោយប្រើ PIN](/exam/km/midterm.html) |
 | **Final project · ប្រព័ន្ធ FoodBridge របស់អ្នក** | សប្ដាហ៍ទី 9–10 | [Notebook](notebooks/Final_Project.ipynb) | [PDF](/slides/km/Final_Project_Brief.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Final_Project.ipynb) |
 | **Python Basics · មើលរហ័ស (ស្រេចចិត្ត)** | សប្ដាហ៍ណាក៏បាន | [Notebook](notebooks/Python_Basics.ipynb) | — | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Python_Basics.ipynb) |
+| **អំពី Final project** (សង្ខេបខ្លី) | សប្ដាហ៍ទី 8–10 | [មគ្គុទ្ទេសក៍ Final project](FINAL_PROJECT.md) | [PDF](/slides/km/On_Final_Project.pdf) | — |
 | **ការណែនាំវគ្គសិក្សា** (ថ្នាក់ដំបូង) | សប្ដាហ៍ទី 1 | [មគ្គុទ្ទេសក៍វគ្គសិក្សា](COURSE_GUIDE.md) | [PDF](/slides/km/Orientation.pdf) | — |
 
 ## ព័ត៌មានអំពីវគ្គសិក្សា
