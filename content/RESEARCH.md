@@ -67,6 +67,8 @@ The books: [Python for Everybody (PY4E)](https://www.py4e.com/book) · [Think Py
 - **Check, for example:** make a list of two dictionaries (two invented contacts), find one by its key, and try a key that is not there. Does Python do what the book and the AI said?
 - **Your view:** *Should a status (for example "approved" or "delivered") be free text that anyone can type, or one of a fixed list?*
 
+**Sample full-mark answer (PDF):** [Research 4 sample answer](/downloads/research/R4_sample_answer.pdf). Read it after you submit your own; your answer must be in your own words.
+
 ## R5 · What happens to data when the power goes off
 
 *From [Week 6 · Lifecycles](notebooks/Week_06.ipynb).*
