@@ -46,7 +46,7 @@ Half a page, written in class. It is your plan, and the first draft of your repo
 ## Part 1 · It runs
 
 - `bridge.check("all", folder="my_foodbridge")` shows ✅ for the parts you wrote, and no ⚠️ file problem.
-- `bridge.show("app", script=["1", "2", "3", "q"])` shows your menu working (add `"4"` if your extension added a choice).
+- `bridge.show("app", script=["1", "2", "3", "4", "q"])` shows your menu working (add `"6"` if your extension added a choice).
 - Running `python app.py` in a terminal is a good extra row in your verification log (the Week 9 Go further), but it is not required.
 
 ## Part 2 · Make it yours
@@ -100,18 +100,18 @@ Choose **one** extension in Week 8 and plan it in your charter in Week 9. You ma
 | Extension | Started in | Where the code goes | How you see it |
 |---|---|---|---|
 | **A new rule or field, with its check** | Week 5 Go further (your own input rule) · Week 6 Go further (a new state such as `returned`) | `data_model.py` (`clean_offer`) or `lifecycle.py` (`ALLOWED_MOVES`) | `bridge.show("sheet")` or `bridge.show("lifecycle")` |
-| **A volunteer view** | Week 8 (who may see which field) | `report.py` (`VOLUNTEER_FIELDS`, `volunteer_row(record)`) and choice `"4"` in `app.py` | `bridge.show("app", script=["4", "q"])` |
-| **A weekly summary report or chart** | Week 7 Go further (an event summary) | `report.py` (a summary function) and choice `"4"` in `app.py` | `bridge.show("app", script=["4", "q"])` |
+| **A volunteer view** | Week 8 (who may see which field) | `report.py` (`VOLUNTEER_FIELDS`, `volunteer_row(record)`) and choice `"6"` in `app.py` | `bridge.show("app", script=["6", "q"])` |
+| **A weekly summary report or chart** | Week 7 Go further (an event summary) | `report.py` (a summary function) and choice `"6"` in `app.py` | `bridge.show("app", script=["6", "q"])` |
 | **The public page from Week 8** | Week 8 Go further (the public HTML page) | `screen.py`: `make_page(records)` returns your page as text | `bridge.show("screen")` |
 | **A screen written by an AI, checked with a canary test** | Week 10 (reading AI code) | `screen.py`: `make_page(records)`, written by an AI from your contract | `bridge.show("screen")` |
 
-A new choice `"4"` in `handle_choice` also needs your `MENU` line in `app.py` to mention it.
+A new choice `"6"` in `handle_choice` also needs your `MENU` line in `app.py` to mention it.
 
 **A new rule or field.** *Example:* a contact, when it is given, must contain `"@"`; the message says *"The contact must be an email address, for example name@example.org."* Or a new state `returned`, for food a partner sends back: `"picked_up": ["delivered", "returned"]`. *How to test it:* one input that your new rule refuses (and that the old rules accepted), and one input just on the other side of the line that is still accepted. For a new state: one move that is now allowed, and one that is still not. *Watch out:* the kit's own test rows do not have your new field, so a new field must be **optional** (a missing value is fine, or gets a default). If you add it to `REQUIRED_FIELDS`, the kit's check of `clean_offer` fails.
 
-**A volunteer view.** *Example:* `VOLUNTEER_FIELDS = ["id", "donor", "food", "portions", "hours_left", "partner"]` and `volunteer_row(record)`, which works like `public_row`. Choice `"4"` lists the open offers, most urgent first, one volunteer row each. What does a volunteer need that the public must not see? What must a volunteer still not see? *How to test it:* `volunteer_row` returns exactly your fields; the contact is not among them (if that is your decision); choice `"4"` shows an open offer and leaves out a delivered one.
+**A volunteer view.** *Example:* `VOLUNTEER_FIELDS = ["id", "donor", "food", "portions", "hours_left", "partner"]` and `volunteer_row(record)`, which works like `public_row`. Choice `"6"` lists the open offers, most urgent first, one volunteer row each. What does a volunteer need that the public must not see? What must a volunteer still not see? *How to test it:* `volunteer_row` returns exactly your fields; the contact is not among them (if that is your decision); choice `"6"` shows an open offer and leaves out a delivered one.
 
-**A weekly summary report or chart.** *Example:* choice `"4"` prints *"Offers: 4 · portions offered: 100 · delivered: 18 · rejected: 40 · still open: 42"*, from a function such as `summary_text(records)`; or, from your Week 7 history, how many offers were added, moved and refused. A chart is drawn from a function that returns the numbers: test the numbers, not the picture. *How to test it:* the numbers for the four sample records, worked out by hand **before** you run; and an empty list, which must give zeros, not a crash (a rate of an empty group is 0.0).
+**A weekly summary report or chart.** *Example:* choice `"6"` prints *"Offers: 4 · portions offered: 100 · delivered: 18 · rejected: 40 · still open: 42"*, from a function such as `summary_text(records)`; or, from your Week 7 history, how many offers were added, moved and refused. A chart is drawn from a function that returns the numbers: test the numbers, not the picture. *How to test it:* the numbers for the four sample records, worked out by hand **before** you run; and an empty list, which must give zeros, not a crash (a rate of an empty group is 0.0).
 
 **The public page from Week 8.** *Example:* your Week 8 page code moves into `make_page(records)` in `screen.py`. It returns the page as one string, uses `public_row` from `report.py` (import it, do not copy it), uses `html.escape`, and leaves out rejected and cancelled offers. *How to test it:* a page made from a record with a contact never shows the contact; a food name with `<b>` in it shows as plain text (`&lt;b&gt;`); a rejected offer is not on the page. *Canary:* add or remove one field in `PUBLIC_FIELDS`: your page must change too. If it does not, the page copied the fields instead of using `public_row`.
 
