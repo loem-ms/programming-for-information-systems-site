@@ -75,6 +75,7 @@ New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea o
 - [Setup](SETUP.md): Colab or your own computer
 - [Assessment](ASSESSMENT.md): how you are graded, and the rules for AI tools
 - [Research tasks](RESEARCH.md): the six short research tasks and when they are shared
+- [Sample answers](SAMPLE_ANSWERS.md): full-mark sample answers to the research tasks, to read after you submit
 - [Final project](FINAL_PROJECT.md): your own system in five parts, from the Week 5 journal to Demo day
 - [Free Python & programming reading](COURSE_LINKS.md): optional free online books (PY4E, Automate the Boring Stuff, Think Python) and Python Tutor
 - [Instructor](INSTRUCTOR.md) · [Course links & extra reading](COURSE_LINKS.md) · [Questions and help](CONTRIBUTING.md)
