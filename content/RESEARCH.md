@@ -69,6 +69,8 @@ The books: [Python for Everybody (PY4E)](https://www.py4e.com/book) · [Think Py
 
 **Sample full-mark answer (PDF):** [Research 4 sample answer](/downloads/research/R4_sample_answer.pdf). Read it after you submit your own; your answer must be in your own words.
 
+**Explainer notebook (optional):** [Lists, dictionaries and objects, side by side](notebooks/Research_4.ipynb): the ideas of R4 compared, with code you can run and two small practices.
+
 ## R5 · What happens to data when the power goes off
 
 *From [Week 6 · Lifecycles](notebooks/Week_06.ipynb).*

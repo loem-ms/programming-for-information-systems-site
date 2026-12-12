@@ -98,6 +98,10 @@
             "title": "Sample answers"
           },
           {
+            "file": "content/notebooks/Research_4.ipynb",
+            "title": "R4 explainer: lists, dictionaries, objects"
+          },
+          {
             "file": "content/INSTRUCTOR.md",
             "title": "Meet the instructor"
           },
@@ -206,6 +210,10 @@
               {
                 "file": "content/km/SAMPLE_ANSWERS.md",
                 "title": "ចម្លើយគំរូ"
+              },
+              {
+                "file": "content/km/notebooks/Research_4.ipynb",
+                "title": "ការពន្យល់ R4: list, dictionary, object"
               },
               {
                 "file": "content/km/COURSE_LINKS.md",
