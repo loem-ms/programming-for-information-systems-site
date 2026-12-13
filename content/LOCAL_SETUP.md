@@ -1,6 +1,6 @@
 # Your own PC · Virtual environment setup
 
-**Class route.** Start in Week 7 with a Gradio board in Colab. In Week 8, download the ZIP, extract it and open a terminal in the folder containing `my_app/`. Run `python my_app/screen.py`. Close with Ctrl+C before changing screens. The text menu is optional. Use only fictional data.
+Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual system for a different problem in Week 7. Keep one Final Project notebook and use `my_project/` for your own code and data.
 
 You can take the whole course in **Google Colab** (the default, in your browser, with nothing to install) or **on your own PC**. This page walks you through setting up your own PC step by step, using a small **virtual environment (`venv`)** that needs no administrator rights.
 
@@ -12,10 +12,10 @@ You do not have to decide once for the whole semester. You can start in Colab an
 |---|---|---|
 | **Install needed** | Nothing — only a web browser and a Google account | Python 3.10+ and one course folder (about 10 minutes once) |
 | **Internet** | Needed while you work | Needed once to install; after that, everything runs offline |
-| **Where your files live** | Google Drive (`MyDrive/my_foodbridge` or `MyDrive/my_app`) | A folder on your laptop (for example `Documents/foodbridge_course`) |
-| **Weeks 7–8 mini app (`my_app/`)** | Runs inside the notebook, including the Gradio screen | Runs in notebooks **and** directly from a terminal (`tests.py`, `menu.py`, `screen.py`) |
-| **Final project · Track B screens** | **Gradio** | **Gradio**, **Streamlit**, or **tkinter** |
-| **Best when …** | You want zero setup, or you use a shared computer | Your internet drops often, you want to work in VS Code, or you choose Streamlit / tkinter for Track B |
+| FoodBridge | MyDrive/my_foodbridge | my_foodbridge |
+| Final | MyDrive/my_project | my_project |
+| UI | Gradio | Gradio, CLI, Streamlit, tkinter |
+
 
 If you choose Colab, go back to [Setup · Option A](SETUP.md). If you choose your own PC, follow Steps 1–5 below once.
 
@@ -170,79 +170,21 @@ On the [course home](README.md), click **.ipynb** in the **Download** column and
 3. Your web browser opens a local page listing the files in your course folder. Click the week's `.ipynb` file.
 4. When you finish working, save your notebook, go back to the terminal, and press **Ctrl + C** (then `y`) to stop Jupyter.
 
-### How the setup cell works on your PC
 
-Run the first cell of every notebook (**▶ Run this cell first (setup)**), just as in Colab. On your PC it skips Google Drive, unpacks `foodbridge_kit/`, and keeps your project folder (`my_foodbridge/` in Weeks 4–6 and Track A; `my_app/` in Weeks 7–8 and Track B) **right next to the notebook** inside your course folder.
+## Run from the parent folder
 
----
+Open the weekly notebook in the folder containing both projects. First run the preparation cells. To move from Colab, download the relevant folder in Drive, extract it and check there is only one level of nesting. Use a backup before moving your work back to Drive.
 
-## Run the mini app (`my_app/`) from the terminal
-
-In Weeks 7–8 (and Final project **Track B**), you build your own app inside `my_app/`.
-
-**Important rule:** always run commands from **your course folder — the folder that holds `my_app/`** (never from *inside* `my_app/`), with **`(.venv)`** active:
+Choose one command. Stop with Ctrl+C before switching.
 
 ```text
-foodbridge_course/          <-- run your commands here, with (.venv) active
-  .venv/
-  requirements.txt
-  Week_08.ipynb
-  my_app/
-    logic.py
-    tests.py
-    menu.py
-    screen.py
-    screen_streamlit.py     (optional, Track B)
-    screen_tk.py            (optional, Track B)
-    offers.json
+python -m my_foodbridge.screen
+python -m my_project.app
 ```
 
-With `(.venv)` active in `foodbridge_course`:
+The supplied projects use Gradio. If you create your own CLI or tkinter program, give its command in README.md. For a custom Streamlit screen, use `streamlit run my_project/app.py` and adapt imports to its file layout. Use fictional data only.
 
-- **Run your unit tests:**
-  ```text
-  python my_app/tests.py
-  ```
-- **Run the text menu:**
-  ```text
-  python my_app/menu.py
-  ```
-  Type `1`, `2`, `3`, `4`, or `q` to quit.
-- **Run the Gradio browser screen** (Week 8 and Track B default):
-  ```text
-  python my_app/screen.py
-  ```
-  Gradio prints a local address such as `http://127.0.0.1:7860`. Open that address in your browser. Press **Ctrl + C** in the terminal when you want to stop the server.
-- **Run a Streamlit browser screen** (Track B option on your own PC):
-  ```text
-  streamlit run my_app/screen_streamlit.py
-  ```
-  Your browser opens `http://localhost:8501` (if Streamlit asks for an email on the first run, press **Enter** to leave it blank). Press **Ctrl + C** in the terminal to stop it.
-- **Run a tkinter desktop window** (Track B option on your own PC; built into Python):
-  ```text
-  python my_app/screen_tk.py
-  ```
-  A desktop window opens; close the window to stop the program.
-
-*(If you choose Final project **Track A** instead, your folder is `my_foodbridge/`; see [Setup](SETUP.md) for running `app.py`.)*
-
----
-
-## Moving `my_app/` between Google Drive and your PC
-
-Because `my_app/` is just a plain folder of `.py` and `.json` files, you can move it either way:
-
-- **From Colab (Google Drive) to your PC:**
-  1. In Colab, the Weeks 7–8 setup cell saves your files in Google Drive under `MyDrive/my_app`.
-  2. Open [Google Drive](https://drive.google.com/) in your browser, right-click the **`my_app`** folder, and click **Download**.
-  3. Unzip the downloaded `.zip` file and put the `my_app` folder inside your `foodbridge_course` folder.
-  4. Check that `logic.py` sits directly inside `foodbridge_course/my_app/logic.py` (not nested twice as `my_app/my_app/logic.py`).
-- **From your PC back to Colab (Google Drive):**
-  1. Open [Google Drive](https://drive.google.com/) (`MyDrive`).
-  2. If `MyDrive/my_app` does not exist yet, drag your `my_app` folder from your PC into `MyDrive`. If it already exists, open `MyDrive/my_app` and upload your updated `.py` and `.json` files into it (choose **Replace existing files**).
-  3. Open your notebook in Colab and run the setup cell.
-
----
+[Final Project](FINAL_PROJECT.md)
 
 ## Leaving and coming back next time
 
@@ -270,6 +212,5 @@ Because `my_app/` is just a plain folder of `.py` and `.json` files, you can mov
 | `Cannot find empty port` or `Address already in use` | An earlier Gradio, Streamlit, or Jupyter server is still running in another terminal window or notebook cell. Find that terminal and press **Ctrl + C** (or close that terminal window), then run your command again. |
 | Windows Defender Firewall or macOS firewall pops up when starting Gradio, Streamlit, or Jupyter | Your app only needs to talk to the browser on **your own laptop** (`127.0.0.1` / `localhost`). If you do not have administrator rights, click **Cancel** — the local address in your browser will still work. On your own PC, if you click **Allow**, tick **Private networks** only (never Public networks on café or campus Wi-Fi). |
 | `ModuleNotFoundError: No module named 'tkinter'` (or `'_tkinter'`) | Some Linux systems (and Homebrew Python on macOS) package `tkinter` separately. **Ubuntu / Debian Linux:** `sudo apt install python3-tk`. **Fedora:** `sudo dnf install python3-tkinter`. **macOS:** install Python from [python.org/downloads](https://www.python.org/downloads/) (which includes `tkinter`), or run `brew install python-tk` if you used Homebrew. |
-| `can't open file '.../my_app/tests.py'` or `my_app/offers.json` is not found | Your terminal is in the wrong folder (for example inside `my_app/` itself, or in your home folder). Use `cd` to move into your course folder — the folder that **holds** `my_app/` — and run `python my_app/tests.py` from there. |
 
 Still stuck? See [questions and help](CONTRIBUTING.md).

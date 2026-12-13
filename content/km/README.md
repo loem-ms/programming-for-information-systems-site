@@ -18,7 +18,7 @@
 
 **អ្នកមិនចាំបាច់មានចំណេះដឹងពីការសរសេរកម្មវិធី (programming) ពីមុនទេ។**
 
-![ដប់សប្ដាហ៍: សប្ដាហ៍នីមួយៗបន្ថែមផ្នែកមួយ និងគោលការណ៍មួយ ហើយសប្ដាហ៍ទី 9–10 ផ្គុំប្រព័ន្ធរបស់អ្នកបញ្ចូលគ្នា។](../assets/diagrams/km/course_route.svg)
+សប្ដាហ៍ទី 1–8 បង្កើត Campus FoodBridge ក្នុង `my_foodbridge/`។ ចាប់ផ្ដើមគម្រោងផ្ទាល់ខ្លួនសម្រាប់បញ្ហាផ្សេងនៅទី 7។ ប្រើ Final Project notebook ដដែល និងរក្សាកូដនិងទិន្នន័យក្នុង `my_project/`។
 
 ## ដំណើរនៃវគ្គសិក្សា
 
@@ -30,10 +30,10 @@
 - **សប្ដាហ៍ទី 4 — [Functions ដែលអាចទុកចិត្តបាន · file ដំបូងរបស់អ្នក · Midterm](notebooks/Week_04.ipynb)** · function មួយ ការងារមួយ: ផ្នែកនីមួយៗ ត្រូវបានបង្កើតជា function តូចៗ ដែលអ្នកអាចសាកល្បង និងទុកចិត្តបាន ដាក់ចូល file ដំបូងរបស់អ្នក ហើយ Midterm ពិនិត្យអ្វីដែលអ្នកបានរៀនរហូតមកដល់ពេលនេះ។
 - **សប្ដាហ៍ទី 5 — [ការពិនិត្យ input](notebooks/Week_05.ipynb)** · កុំទុកចិត្ត input: បដិសេធសំណើដែលខុស ឬមិនពេញលេញតាំងពីពេលបញ្ចូលដំបូង (នៅច្រកពិនិត្យទិន្នន័យចូល) ជំនួសឱ្យការកត់ចូលសៀវភៅ រួចបង្កបញ្ហានៅពេលក្រោយ។
 - **សប្ដាហ៍ទី 6 — [Lifecycle](notebooks/Week_06.ipynb)** · ទប់ស្កាត់កុំឱ្យកើតស្ថានភាពខុស: សំណើមួយ អាចប្ដូរស្ថានភាពបានតែតាមជំហានដែលសមហេតុផលប៉ុណ្ណោះ ដូច្នេះវាមិនអាចលោតទៅស្ថានភាពខុស ដោយស្ងាត់ៗ គ្មាននរណាដឹងបានទេ។
-- **សប្ដាហ៍ទី 7 — [ឯកសារ Module និងកម្មវិធី Gradio ដំបូង](notebooks/Week_07.ipynb)** · រក្សាចំណាយ ប្រើឯកសារផ្ទាល់ខ្លួនតាម import និងបង្កើតក្តារបង្ហាញក្នុង Gradio។
-- **សប្ដាហ៍ទី 8 — [បង្កើតកម្មវិធីអន្តរកម្ម](notebooks/Week_08.ipynb)** · ភ្ជាប់ input និងប៊ូតុង។ ចុះបញ្ជី ស្វែងរក និងកែសំណើ រួចបើកវិញក្នុង Colab ឬ PC។
-- **សប្ដាហ៍ទី 9 — [រំលឹកមេរៀន និងវគ្គសាងសង់ (build studio)](notebooks/Week_09.ipynb)** · Track, ផែនការគម្រោងខ្លី, ចំណុចត្រួតពិនិត្យ: ក្នុងថ្នាក់វែងតែមួយ អ្នករំលឹកមេរៀនសប្ដាហ៍ទី 1–8 ជ្រើសរើស Track A · ប្រើ kit (ផ្លូវ A · ប្រើ kit) ឬ Track B · កម្មវិធីផ្ទាល់ខ្លួនរបស់អ្នក (ផ្លូវ B) សរសេរផែនការគម្រោងខ្លី (charter) ប្រវែងកន្លះទំព័រ ហើយបង្កើតកម្មវិធីរបស់អ្នកឆ្លងកាត់ចំណុចត្រួតពិនិត្យ (checkpoint) ទាំងបី នៅក្នុងវគ្គសាងសង់ (build studio)។
-- **សប្ដាហ៍ទី 10 — [បញ្ចប់ របាយការណ៍ និងថ្ងៃបង្ហាញ (Demo day)](notebooks/Week_10.ipynb)** · ផ្ទៀងផ្ទាត់ មុននឹងទុកចិត្ត: អ្នកផ្ទៀងផ្ទាត់កម្មវិធីរបស់អ្នកដោយការ run កូដសាជាថ្មីទាំងអស់ពីដើម (clean run) បញ្ចប់របាយការណ៍ `README.md` របស់អ្នក ដាក់ស្នើ file zip តែមួយនៅពេលបិទការកែប្រែកូដ (code freeze) ហើយបង្ហាញការងាររបស់អ្នកនៅថ្ងៃបង្ហាញ (Demo day)។
+- **សប្ដាហ៍ទី 7 · [ឯកសារ Module និងកម្មវិធី Gradio ដំបូង](notebooks/Week_07.ipynb)** · ឯកសារ CRUD និង import · ចុះបញ្ជី និងរក្សាសំណើតាម Gradio · Research 6 និងសំណើមួយទំព័រ
+- **សប្ដាហ៍ទី 8 · [បញ្ចប់ FoodBridge និងចាប់ផ្ដើមគម្រោងផ្ទាល់ខ្លួន](notebooks/Week_08.ipynb)** · ពិនិត្យគំនិត និងភ្ជាប់កម្មវិធី · បញ្ចប់ FoodBridge រួចអនុវត្តគម្រោងខ្លួន 90 នាទី · កំណែដំបូង
+- **សប្ដាហ៍ទី 9 · [អភិវឌ្ឍប្រព័ន្ធផ្ទាល់ខ្លួន](notebooks/Week_09.ipynb)** · អនុវត្ត ពិនិត្យ និងកែលម្អ · បង្ហាញ F1–F8 និងសាកជាគូ · បញ្ចប់ README និងហាត់បង្ហាញ
+- **សប្ដាហ៍ទី 10 · [ប្រគល់ និងបង្ហាញ](notebooks/Week_10.ipynb)** · ផ្ទៀងផ្ទាត់ពីដើម · ដាក់ ZIP មួយមុន 1:40 · បង្ហាញពី 1:50 ដល់ 4:30
 
 ## ចាប់ផ្ដើមនៅទីនេះ
 
@@ -55,9 +55,9 @@
 | **5** · ការពិនិត្យ input | កុំទុកចិត្ត input | [Notebook](notebooks/Week_05.ipynb) | [PDF](/slides/km/Week_05_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_05.ipynb) | [.ipynb](/downloads/km/Week_05.ipynb) |
 | **6** · Lifecycle | ទប់ស្កាត់កុំឱ្យកើតស្ថានភាពខុស | [Notebook](notebooks/Week_06.ipynb) | [PDF](/slides/km/Week_06_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_06.ipynb) | [.ipynb](/downloads/km/Week_06.ipynb) |
 | **7** · ឯកសារ Module និងកម្មវិធី Gradio ដំបូង | កុំឱ្យបាត់បង់ទិន្នន័យ | [Notebook](notebooks/Week_07.ipynb) | [PDF](/slides/km/Week_07_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_07.ipynb) | [.ipynb](/downloads/km/Week_07.ipynb) |
-| **8** · បង្កើតកម្មវិធីអន្តរកម្ម | បំបែកអ្វីដែលប្រែប្រួល ចេញពីអ្វីដែលនៅដដែល | [Notebook](notebooks/Week_08.ipynb) | [PDF](/slides/km/Week_08_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_08.ipynb) | [.ipynb](/downloads/km/Week_08.ipynb) |
-| **9** · រំលឹកមេរៀន និងវគ្គសាងសង់ (build studio) | Track, ផែនការគម្រោងខ្លី, ចំណុចត្រួតពិនិត្យ | [Notebook](notebooks/Week_09.ipynb) | [PDF](/slides/km/Week_09_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_09.ipynb) | [.ipynb](/downloads/km/Week_09.ipynb) |
-| **10** · បញ្ចប់ របាយការណ៍ និងថ្ងៃបង្ហាញ (Demo day) | ផ្ទៀងផ្ទាត់ មុននឹងទុកចិត្ត | [Notebook](notebooks/Week_10.ipynb) | [PDF](/slides/km/Week_10_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_10.ipynb) | [.ipynb](/downloads/km/Week_10.ipynb) |
+| **8** · បញ្ចប់ FoodBridge និងចាប់ផ្ដើមគម្រោងផ្ទាល់ខ្លួន | បំបែកអ្វីដែលប្រែប្រួល ចេញពីអ្វីដែលនៅដដែល | [Notebook](notebooks/Week_08.ipynb) | [PDF](/slides/km/Week_08_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_08.ipynb) | [.ipynb](/downloads/km/Week_08.ipynb) |
+| **9** · អភិវឌ្ឍប្រព័ន្ធផ្ទាល់ខ្លួន | សាកជាមួយអ្នកប្រើ | [Notebook](notebooks/Week_09.ipynb) | [PDF](/slides/km/Week_09_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_09.ipynb) | [.ipynb](/downloads/km/Week_09.ipynb) |
+| **10** · ប្រគល់ និងបង្ហាញ | ផ្ទៀងផ្ទាត់ មុននឹងទុកចិត្ត | [Notebook](notebooks/Week_10.ipynb) | [PDF](/slides/km/Week_10_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_10.ipynb) | [.ipynb](/downloads/km/Week_10.ipynb) |
 
 **មុននឹងកែ notebook ក្នុង Colab: ចុចលើពាក្យ Copy to Drive (ឬ ចូលទៅកាន់ File រួចចុច Save a copy in Drive)។** notebook នីមួយៗពន្លា (unpack) ប្រព័ន្ធរបស់វគ្គសិក្សាដោយខ្លួនឯង មិនបាច់ upload អ្វីទេ។ [FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) គឺជាប្រព័ន្ធពេញលេញ សម្រាប់ run នៅផ្ទះ (ដាក់ `LANGUAGE = "km"` ក្នុង `my_settings.py` ដើម្បីឃើញអេក្រង់ជាភាសាខ្មែរ)។
 
@@ -66,10 +66,10 @@
 | | ពេលណា | អាន | ស្លាយ | Run |
 |---|---|---|---|---|
 | **Midterm · បញ្ជរបណ្ណាល័យសាកលវិទ្យាល័យ** | សប្ដាហ៍ទី 4 · វគ្គទី 3 | [ព័ត៌មាន និង PIN](MIDTERM.md) | [PDF](/slides/km/Midterm_Brief.pdf) | [🔒 បើកដោយប្រើ PIN](/exam/km/midterm.html) |
-| **Final project · កម្មវិធី FoodBridge របស់អ្នក** | សប្ដាហ៍ទី 9–10 | [Notebook](notebooks/Final_Project.ipynb) | [PDF](/slides/km/Final_Project_Brief.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Final_Project.ipynb) |
+| **Final project · បង្កើតប្រព័ន្ធព័ត៌មានផ្ទាល់ខ្លួន** | សប្ដាហ៍ទី 7–10 | [Notebook](notebooks/Final_Project.ipynb) | [PDF](/slides/km/Final_Project_Brief.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Final_Project.ipynb) |
 | **Python Basics · មើលរហ័ស (ស្រេចចិត្ត)** | សប្ដាហ៍ណាក៏បាន | [Notebook](notebooks/Python_Basics.ipynb) | — | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Python_Basics.ipynb) |
 | **កិច្ចការស្រាវជ្រាវទី 4 · list, dictionary និង object ដាក់ប្រៀបធៀបគ្នា (ស្រេចចិត្ត)** | បន្ទាប់ពីកិច្ចការស្រាវជ្រាវទី 4 | [Notebook](notebooks/Research_4.ipynb) | — | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Research_4.ipynb) |
-| **អំពី Final project** (សង្ខេបខ្លី) | សប្ដាហ៍ទី 8–10 | [មគ្គុទ្ទេសក៍ Final project](FINAL_PROJECT.md) | [PDF](/slides/km/On_Final_Project.pdf) | — |
+| **អំពី Final project** (សង្ខេបខ្លី) | សប្ដាហ៍ទី 7–10 | [មគ្គុទ្ទេសក៍ Final project](FINAL_PROJECT.md) | [PDF](/slides/km/On_Final_Project.pdf) | — |
 | **ការណែនាំវគ្គសិក្សា** (ថ្នាក់ដំបូង) | សប្ដាហ៍ទី 1 | [មគ្គុទ្ទេសក៍វគ្គសិក្សា](COURSE_GUIDE.md) | [PDF](/slides/km/Orientation.pdf) | — |
 
 ## ព័ត៌មានអំពីវគ្គសិក្សា
@@ -80,7 +80,7 @@
 - [ការវាយតម្លៃ](ASSESSMENT.md): របៀបដាក់ពិន្ទុ និងវិធានសម្រាប់ប្រើឧបករណ៍ AI
 - [កិច្ចការស្រាវជ្រាវ](RESEARCH.md): កិច្ចការស្រាវជ្រាវខ្លីៗទាំងប្រាំមួយ និងពេលដែលត្រូវចែករំលែក
 - [ចម្លើយគំរូ](SAMPLE_ANSWERS.md): ចម្លើយគំរូដែលទទួលបានពិន្ទុពេញ សម្រាប់កិច្ចការស្រាវជ្រាវ ដើម្បីអាន បន្ទាប់ពីអ្នកដាក់ស្នើរួច
-- [Final project](FINAL_PROJECT.md): កម្មវិធី FoodBridge របស់អ្នក ជាពីរផ្លូវ (Track A · ប្រើ kit ឬ Track B · កម្មវិធីផ្ទាល់ខ្លួនរបស់អ្នក) និងប្រាំផ្នែក រហូតដល់ថ្ងៃបង្ហាញ (Demo day)
+- [Final project](FINAL_PROJECT.md) · ជ្រើសចំណាយ កិច្ចការ ស្តុក ឬបញ្ហាផ្ទាល់។ កម្មវិធីសាមញ្ញដំណើរការ ការពិនិត្យដោយដៃ README ច្បាស់ និងការបង្ហាញអាចបាន 100/100។ ការកែលម្អស្រេចចិត្តអាចបាន Bonus ដល់ 15។
 - [ឯកសារអានបន្ថែម និងសៀវភៅ Python ឥតគិតថ្លៃ](COURSE_LINKS.md): សៀវភៅអនឡាញឥតគិតថ្លៃ (ស្រេចចិត្ត) សម្រាប់អ្នកចាប់ផ្ដើមដំបូង (PY4E, Automate the Boring Stuff, Think Python) និង Python Tutor
 - [អំពីគ្រូ (English)](../INSTRUCTOR.md) · [សំណួរ និងជំនួយ (English)](../CONTRIBUTING.md)
 

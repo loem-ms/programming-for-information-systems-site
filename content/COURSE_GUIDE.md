@@ -45,7 +45,7 @@ Each principle is a habit of a responsible developer. Together they help you che
 | 5 | **Never trust input** | Check at the door, explain problems in plain words, change nothing when input is bad. |
 | 6 | **Make wrong states hard to reach** | Allow only the moves that make sense; keep the rule next to the data. |
 | 7 | **Never lose data** | Save safely, keep a history, and be able to explain what happened. |
-| 7 | **Right information for the right person** | Honest numbers; private data kept private. |
+| 8 | **Right information for the right person** | Honest numbers; private data kept private. |
 | 8 | **Separate what changes from what stays** | Keep decisions (settings, rules) apart from machinery (storage, screens). |
 | 8–10 | **Verify before you trust** | Tests, clean runs and code review, especially for code written by AI. |
 
@@ -53,9 +53,9 @@ Weeks 1–6 each have a **⚖️ Good or risky?** exercise: two versions of code
 
 ## The ten weeks
 
-Read this table as a journey that starts with the paper notebook. In Week 1 you meet the finished system that replaces it. In Weeks 2–6 you build its core parts one per week: rules, records, functions, input checks and lifecycles. In Weeks 7–8 you build one small FoodBridge app (`my_app/`) from an empty file, one concept per session, so every line is visible and you see how the same logic sits behind different screens. Weeks 9 and 10 have **no sessions**: each is a single long Final-project class.
+Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual system for a different problem in Week 7. Keep one Final Project notebook and use `my_project/` for your own code and data.
 
-| Week | Topic | Python you learn | Part you build | Your decision |
+| Week | Topic | Focus | Practical work | Decision or deliverable |
 |---|---|---|---|---|
 | 1 | [What is an information system?](notebooks/Week_01.ipynb) | values, names, types, f-strings | an offer summary | the system's name |
 | 2 | [Rules and decisions](notebooks/Week_02.ipynb) | comparisons, `if`/`elif`/`else`, a first function | `pickup_label`, `urgency` | team size, urgency hours |
@@ -63,16 +63,14 @@ Read this table as a journey that starts with the paper notebook. In Week 1 you 
 | 4 | [Functions you can trust · Your first files · **Midterm**](notebooks/Week_04.ipynb) | `def`, `return`, docstrings, `assert` tests, creating `.py` files | `rules.py`, `records.py` (`open_portions`) | rule constants in `rules.py` |
 | 5 | [Checking input](notebooks/Week_05.ipynb) | string methods, `int()`, exceptions, `try`/`except`, an error list, returning two values | `data_model.py`: `clean_offer` | limits and required fields |
 | 6 | [Lifecycles](notebooks/Week_06.ipynb) | dict of lists, `in`, `.get()`, `while` loops, reading a class | `lifecycle.py`: `ALLOWED_MOVES`, `can_move` | whether approval is required |
-| 7 | [Files, modules and your first Gradio app](notebooks/Week_07.ipynb) | text files, JSON, modules, import | Connect earlier files and build a Gradio board. | What survives restart? |
-| 8 | [Build an interactive app](notebooks/Week_08.ipynb) | Gradio callbacks, validation, sorting and counting | Add, find, change and reload an offer. | Choose a screen. |
-| 9 | [Review and build studio](notebooks/Week_09.ipynb) *(no sessions)* | Follow one change, then compare two urgency thresholds | choose Track A or Track B, write the **charter**, build studio (**CP1–CP3**) | three decisions for your Final |
-| 10 | [Finish, report and Demo day](notebooks/Week_10.ipynb) *(no sessions)* | clean run, `tests.py`, verification log | finish your app, `README.md`, **code freeze**, **Demo day** | — |
-
-By the end of Week 8 you have seen the core design idea of the course: **the logic is the same; only the screen changes.** In Weeks 9–10 you choose **Track A · the kit** (`my_foodbridge/`) or **Track B · your own app** (`my_app/`), finish and test your app, write your report and present it on Demo day.
+| 7 | [Files, modules and your first Gradio app](notebooks/Week_07.ipynb) | Files, CRUD and direct imports | Register and save an offer using Gradio | Research 6 and one-page proposal |
+| 8 | [Finish FoodBridge and start your project](notebooks/Week_08.ipynb) | Review ideas and integrate the app | Finish FoodBridge, then spend 90 minutes on your system | First working version |
+| 9 | [Develop your own system](notebooks/Week_09.ipynb) | Build, review and improve | Demonstrate F1–F8 and test with a partner | Finish the README and rehearse |
+| 10 | [Deliver and present](notebooks/Week_10.ipynb) | Verify a clean start | Submit one ZIP by 1:40 | Present from 1:50 to 4:30 |
 
 ## How a week works
 
-Weeks 1–8 each have three 90-minute sessions and one notebook.
+Each week lasts 270 minutes. From Week 7, keep one Final Project notebook alongside the weekly materials.
 
 In **Weeks 4–6**, every week has the same shape:
 
@@ -84,13 +82,7 @@ In **Weeks 4–6**, every week has the same shape:
 | **Session 3 · Build and decide** | Write this week's file in `my_foodbridge/`, check it (✅/❌), see your system (`bridge.show`), make **your decision** with evidence from data, and write three lines in your **📓 project journal**. |
 | **Finish** | A checklist, **📚 Read more** (a Python Basics section and one chapter of a free book), the research task (if any) and a look at next week. |
 
-Weeks 1–3 have a lighter version of this shape, with your code in notebook cells instead of files.
-
-In **Weeks 7–8**, spend 150 minutes on a service queue or repair desk, then 120 minutes applying the same ideas to FoodBridge. Run **Check** for feedback. We provide the practice checks and starter files. Your two original Final tests are separate.
-
-In **Weeks 9–10**, there are **no sessions**: each week is one long class (270 minutes, breaks included) for review, building, finishing your report and Demo day.
-
-**The minimum is always reachable.** If you run every cell and complete the core tasks, you have a working app.
+In Weeks 7–8 use the prepared practice checks. Week 9 is a three-session development workshop. Week 10 ends with 160 minutes of presentations.
 
 ## Research tasks
 
@@ -98,18 +90,7 @@ Six short research tasks (5% each) take the course outside the notebook. In R1 a
 
 ## Your final project
 
-In the Final you show **one working FoodBridge app that you can explain**, choosing between **two tracks** that show the same six features (**F1–F6**) and use the same marks:
-
-- **Track A · the kit (`my_foodbridge/`):** your Week 4–6 files plus the kit's model files for the rest, your three decisions, and **one extension** from the menu (often choice `"6"`).
-- **Track B · your own app (`my_app/`):** your `logic.py` and `tests.py` from Weeks 7–8 behind **your own screen** (**Gradio** by default in Colab or on a PC; **Streamlit** or **tkinter** on your own PC — see [running your app on your own PC](LOCAL_SETUP.md) — or another library with the instructor's OK), with every rule kept in `logic.py`.
-
-How the Final builds across the last four weeks:
-
-- **Weeks 7–8:** build `my_app/` step by step, keep three lines in your 📓 project journal, and meet the two tracks in Week 8, Session 3.
-- **Week 9 (one long class):** review Weeks 1–8, choose Track A or Track B, write a half-page **charter**, and work in the **build studio** with three checkpoints (**CP1–CP3**).
-- **Week 10 (one long class):** finish your app and a clean run, complete your short **report** (`README.md`), submit one zip at the **code freeze (1:40)**, and present on **Demo day** (3 minutes, a live change, and one question).
-
-See the [final project guide](FINAL_PROJECT.md).
+Choose expenses, tasks, inventory or a problem of your own. A simple working application, manual checks, a clear README and a demonstration can earn 100/100. Optional improvements can earn up to 15 bonus points. [Final project](FINAL_PROJECT.md) · [Notebook](notebooks/Final_Project.ipynb)
 
 ## Using AI tools
 
