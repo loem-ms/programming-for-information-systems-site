@@ -84,13 +84,13 @@ The books: [Python for Everybody (PY4E)](https://www.py4e.com/book) · [Think Py
 
 ## R6 · Code written by AI
 
-*From [Week 7 · Saving and history](notebooks/Week_07.ipynb).*
+*From [Week 7 · Your own app: data, files and order](notebooks/Week_07.ipynb).*
 
 **The concept:** How far can you trust code that an AI writes? How do you **test** it?
 
 - **Read:** Python Basics "07 · Functions and `return`" and "10 · Tests with `assert`". Then one chapter: the "Debugging" section of a Think Python chapter (for example "Functions"). Use Python Tutor to watch a function run line by line.
-- **Ask, for example:** give the AI a small contract, such as *"Write a Python function `average_mark(marks)` that returns the average of a list of marks, and 0 for an empty list. Explain each line."* Follow up with an everyday example from Cambodia where such code is used and *"What can go wrong with this function?"*
-- **Check:** test the AI's function with **your own cases**, written as `assert` lines: a normal case, a boundary case and an odd case (for example an empty list). Show each case and its result. Did the function pass every one? If not, which case caught the problem? Paste the function into Python Tutor and follow one case.
+- **Ask** for a function called `average_mark(marks)` that returns the average of the marks and returns 0 for an empty list. Ask the author to explain it and describe a situation where it could go wrong.
+- **Check** the suggested function in the last exercise of Week 7. Run the supplied Check. Record the result and explain a line you verified in Python Tutor. If the check fails, describe a fix and rerun it.
 - **Your view:** *Who is responsible when AI-written code harms someone?*
 
 ## Using AI tools for research

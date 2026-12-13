@@ -17,6 +17,10 @@
         "title": "Setup"
       },
       {
+        "file": "content/LOCAL_SETUP.md",
+        "title": "Your own PC"
+      },
+      {
         "title": "Weekly notebooks",
         "children": [
           {
@@ -45,19 +49,19 @@
           },
           {
             "file": "content/notebooks/Week_07.ipynb",
-            "title": "Week 7 · Saving and history"
+            "title": "Week 7 · Your own app: data, files and order"
           },
           {
             "file": "content/notebooks/Week_08.ipynb",
-            "title": "Week 8 · Reports, screens and a first chart"
+            "title": "Week 8 · Modules, menus and a browser screen"
           },
           {
             "file": "content/notebooks/Week_09.ipynb",
-            "title": "Week 9 · Assemble and analyse"
+            "title": "Week 9 · Review and build studio"
           },
           {
             "file": "content/notebooks/Week_10.ipynb",
-            "title": "Week 10 · Verify, hand over, present"
+            "title": "Week 10 · Finish, report, Demo day"
           }
         ]
       },
@@ -131,6 +135,10 @@
             "title": "ការរៀបចំ (Setup)"
           },
           {
+            "file": "content/km/LOCAL_SETUP.md",
+            "title": "កុំព្យូទ័រផ្ទាល់ខ្លួន (Your own PC)"
+          },
+          {
             "title": "Notebooks ប្រចាំសប្ដាហ៍",
             "children": [
               {
@@ -159,19 +167,19 @@
               },
               {
                 "file": "content/km/notebooks/Week_07.ipynb",
-                "title": "សប្ដាហ៍ទី 7 · ការរក្សាទុក និងប្រវត្តិ"
+                "title": "សប្ដាហ៍ទី 7 · កម្មវិធីផ្ទាល់ខ្លួនរបស់អ្នក៖ ទិន្នន័យ file និងលំដាប់"
               },
               {
                 "file": "content/km/notebooks/Week_08.ipynb",
-                "title": "សប្ដាហ៍ទី 8 · របាយការណ៍ អេក្រង់ និងក្រាហ្វដំបូង"
+                "title": "សប្ដាហ៍ទី 8 · Module, menu និងអេក្រង់លើ browser"
               },
               {
                 "file": "content/km/notebooks/Week_09.ipynb",
-                "title": "សប្ដាហ៍ទី 9 · ការផ្គុំប្រព័ន្ធ និងការវិភាគទិន្នន័យ"
+                "title": "សប្ដាហ៍ទី 9 · រំលឹកមេរៀន និងវគ្គសាងសង់ (build studio)"
               },
               {
                 "file": "content/km/notebooks/Week_10.ipynb",
-                "title": "សប្ដាហ៍ទី 10 · ផ្ទៀងផ្ទាត់ ផ្ទេរការងារ និងបង្ហាញ"
+                "title": "សប្ដាហ៍ទី 10 · បញ្ចប់ របាយការណ៍ និងថ្ងៃបង្ហាញ (Demo day)"
               }
             ]
           },

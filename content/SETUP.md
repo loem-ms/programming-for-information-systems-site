@@ -1,10 +1,17 @@
 # Setup
 
-You need only a web browser and a Google account. Every notebook carries its own copy of the course system, so there is **nothing to install and no files to upload**.
+Read this page before you open your first notebook, and come back to it whenever a notebook will not run.
 
-Read this page before you open your first notebook, and come back to it whenever a notebook will not run. Most students use Option A; Option B is there if you prefer to work offline.
+## Where will you work? Colab (default) or your own PC
 
-## Option A · Google Colab (recommended)
+You can complete the course in your web browser with **Google Colab** or offline on **your own PC**:
+
+- **Google Colab (default, Option A below):** you need only a web browser and a Google account. Every notebook carries its own copy of the course system, so there is **nothing to install and no files to upload**. Works for every week, the Weeks 7–8 `my_app/` mini app (including Gradio), and both tracks of the Final project.
+- **Your own PC ([step-by-step virtual environment guide](LOCAL_SETUP.md)):** you install Python 3.10 or newer once and create a small virtual environment (`venv`) in one course folder, with no administrator rights. Choose this if you prefer working offline, want to run `.py` files in VS Code or a terminal, or want to build Final project **Track B** with **Streamlit** or **tkinter** (as well as Gradio).
+
+You can switch later: [Your own PC](LOCAL_SETUP.md) shows how to move your folder between Google Drive and your laptop.
+
+## Option A · Google Colab (default)
 
 1. On the [course home](README.md), click **Open in Colab** for your week.
 2. **File → Save a copy in Drive.** Do this first, every week. Changes you make before saving a copy can be lost.
@@ -16,32 +23,22 @@ Read this page before you open your first notebook, and come back to it whenever
 
 - If Colab says the runtime was reset or disconnected, run the setup cell again, then the cells you need.
 - When confused, use **Runtime → Restart session and run all**. This runs everything fresh, in order.
-- **From Week 4 onward**, the setup cell offers to connect Google Drive so your `my_foodbridge/` folder is saved in `MyDrive/my_foodbridge` and stays with you from week to week. If you decline Drive access, Colab keeps `my_foodbridge/` in a temporary folder for the current session only — it **disappears when the runtime disconnects** (download a copy or reconnect Drive if you want to keep your files). Your notebook itself is always safe in Drive once you save a copy.
+- **From Week 4 onward**, the setup cell offers to connect Google Drive so your `my_foodbridge/` folder (or `my_app/` in Weeks 7–8) is saved in `MyDrive/` and stays with you from week to week. If you decline Drive access, Colab keeps the folder in a temporary location for the current session only — it **disappears when the runtime disconnects** (download a copy or reconnect Drive if you want to keep your files). Your notebook itself is always safe in Drive once you save a copy.
 - Colab currently uses Python 3.13 (checked in November 2026). The course works with any Python from 3.9 on, so a newer Colab version is fine.
 
-## Option B · Your own computer
+## Option B · Your own PC
 
-If Colab is not an option for you, the same notebooks also run on your own computer. Use this if you prefer working offline.
+If you prefer working offline or running your files from a terminal or VS Code, follow **[Your own PC · Virtual environment setup](LOCAL_SETUP.md)**. In summary:
 
-1. Install the latest **Python 3** from [python.org](https://www.python.org/downloads/) (any version from 3.9 on works).
-2. Install Jupyter and matplotlib: open a terminal and run `python -m pip install notebook matplotlib` (on some computers, `python3 -m pip install notebook matplotlib`). `matplotlib` is used for charts in Weeks 5–9.
-3. On the course home, use **Download** to save the week's `.ipynb` file into a folder.
-4. In a terminal in that folder, run `python -m notebook` and open the file.
-5. Run the setup cell. It creates a `foodbridge_kit` folder (and, from Week 4 onward, your `my_foodbridge` folder) next to the notebook.
-
-VS Code with the Python and Jupyter extensions also works: open the `.ipynb` file and choose a Python 3 kernel.
+1. Install **Python 3.10 or newer** from [python.org](https://www.python.org/downloads/) (on Windows, tick **"Add python.exe to PATH"**).
+2. Create one course folder, create and activate a virtual environment (`.venv`), and install [`requirements.txt`](/downloads/local/requirements.txt) (or run the optional one-click setup script on that page).
+3. On the [course home](README.md), use **Download** (`.ipynb`) to save the week's notebook into your course folder, then open it in **VS Code** (selecting the `.venv` kernel) or with `jupyter notebook`.
+4. Run the setup cell. It creates `foodbridge_kit/` (and your `my_foodbridge/` or `my_app/` folder) right next to the notebook.
 
 ## The final project at home (optional)
 
-Your Final project is your own `my_foodbridge/` folder. To run it outside a notebook:
-
-1. Download the folder (Google Drive → right-click `my_foodbridge` → **Download**) and unzip it.
-2. Open a terminal in the `my_foodbridge/` folder.
-3. Run `python app.py` (`python3` on Mac or Linux), then type `1`, `2`, `3` or `q`.
-
-The web app (`bridge.start_web`) runs only in a notebook.
-
-The [FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) is the same system with the default settings.
+- **Track A (`my_foodbridge/`):** to run your kit folder outside a notebook, download `my_foodbridge` from Google Drive, unzip it, open a terminal inside `my_foodbridge/`, and run `python app.py` (`python3` on Mac or Linux), then type `1`, `2`, `3`, `4` or `q` (plus `6` if your extension added choice `"6"`). (The kit's `bridge.start_web` runs inside a notebook.) The [FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) is the reference system with the default settings.
+- **Track B (`my_app/`):** to run `tests.py`, `menu.py`, or a Gradio, Streamlit or tkinter screen on your laptop, follow [Your own PC](LOCAL_SETUP.md).
 
 ## When something goes wrong
 
