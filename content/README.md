@@ -16,7 +16,7 @@ AI can now write a lot of code, and it gets better every year. But an AI cannot 
 
 **No programming background is needed.**
 
-![Ten weeks: each week adds one part and one principle, and Weeks 9–10 put your system together.](assets/diagrams/course_route.svg)
+Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual system for a different problem in Week 7. Keep one Final Project notebook and use `my_project/` for your own code and data.
 
 ## How the course flows
 
@@ -28,10 +28,10 @@ The ten weeks follow the story of that notebook. Each week replaces one weakness
 - **Week 4 — [Functions you can trust · Your first files · Midterm](notebooks/Week_04.ipynb)** · One function, one job: the parts are built as small functions you can test and trust, moved into your first system files, and the Midterm checks what you have learned so far.
 - **Week 5 — [Checking input](notebooks/Week_05.ipynb)** · Never trust input: a wrong or incomplete offer is refused at the door, instead of being copied into the book and causing trouble later.
 - **Week 6 — [Lifecycles](notebooks/Week_06.ipynb)** · Make wrong states hard to reach: an offer can only move through the steps that make sense, so a promise cannot quietly jump to the wrong state.
-- **Week 7 — [Files, modules and your first Gradio app](notebooks/Week_07.ipynb)** · Save expenses, import your own files and build a read-only Gradio board.
-- **Week 8 — [Build an interactive app](notebooks/Week_08.ipynb)** · Connect inputs and buttons. Register, find and update an offer, then reopen it in Colab or on your PC.
-- **Week 9 — [Review and build studio](notebooks/Week_09.ipynb)** · Final track, charter, checkpoints: in one long class you review Weeks 1–8, choose Track A (the kit) or Track B (your own app), write a half-page charter and build your app through three checkpoints in the build studio.
-- **Week 10 — [Finish, report, Demo day](notebooks/Week_10.ipynb)** · Verify before you trust: you verify your app from a clean run, finish your `README.md` report, submit one zip at the code freeze and present your work on Demo day.
+- **Week 7 · [Files, modules and your first Gradio app](notebooks/Week_07.ipynb)** · Files, CRUD and direct imports · Register and save an offer using Gradio · Research 6 and one-page proposal
+- **Week 8 · [Finish FoodBridge and start your project](notebooks/Week_08.ipynb)** · Review ideas and integrate the app · Finish FoodBridge, then spend 90 minutes on your system · First working version
+- **Week 9 · [Develop your own system](notebooks/Week_09.ipynb)** · Build, review and improve · Demonstrate F1–F8 and test with a partner · Finish the README and rehearse
+- **Week 10 · [Deliver and present](notebooks/Week_10.ipynb)** · Verify a clean start · Submit one ZIP by 1:40 · Present from 1:50 to 4:30
 
 ## Start here
 
@@ -53,9 +53,9 @@ New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea o
 | **5** · Checking input | Never trust input | [Notebook](notebooks/Week_05.ipynb) | [PDF](/slides/Week_05_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_05.ipynb) | [.ipynb](/downloads/Week_05.ipynb) |
 | **6** · Lifecycles | Make wrong states hard to reach | [Notebook](notebooks/Week_06.ipynb) | [PDF](/slides/Week_06_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_06.ipynb) | [.ipynb](/downloads/Week_06.ipynb) |
 | **7** · Files, modules and your first Gradio app | Never lose data | [Notebook](notebooks/Week_07.ipynb) | [PDF](/slides/Week_07_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_07.ipynb) | [.ipynb](/downloads/Week_07.ipynb) |
-| **8** · Build an interactive app | Separate what changes from what stays | [Notebook](notebooks/Week_08.ipynb) | [PDF](/slides/Week_08_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_08.ipynb) | [.ipynb](/downloads/Week_08.ipynb) |
-| **9** · Review and build studio | Final track, charter, checkpoints | [Notebook](notebooks/Week_09.ipynb) | [PDF](/slides/Week_09_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_09.ipynb) | [.ipynb](/downloads/Week_09.ipynb) |
-| **10** · Finish, report, Demo day | Verify before you trust | [Notebook](notebooks/Week_10.ipynb) | [PDF](/slides/Week_10_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_10.ipynb) | [.ipynb](/downloads/Week_10.ipynb) |
+| **8** · Finish FoodBridge and start your project | Separate what changes from what stays | [Notebook](notebooks/Week_08.ipynb) | [PDF](/slides/Week_08_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_08.ipynb) | [.ipynb](/downloads/Week_08.ipynb) |
+| **9** · Develop your own system | Test with a user | [Notebook](notebooks/Week_09.ipynb) | [PDF](/slides/Week_09_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_09.ipynb) | [.ipynb](/downloads/Week_09.ipynb) |
+| **10** · Deliver and present | Verify before you trust | [Notebook](notebooks/Week_10.ipynb) | [PDF](/slides/Week_10_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_10.ipynb) | [.ipynb](/downloads/Week_10.ipynb) |
 
 **Before you edit a notebook in Colab: click Copy to Drive (or File → Save a copy in Drive).** Every notebook unpacks the course system itself; nothing to upload. The [FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) is the complete system for running at home.
 
@@ -64,10 +64,10 @@ New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea o
 | | When | Read | Slides | Run |
 |---|---|---|---|---|
 | **Midterm · Campus Library Desk** | Week 4, Session 3 | [Exam info & PIN](MIDTERM.md) | [PDF](/slides/Midterm_Brief.pdf) | [🔒 Unlock with PIN](/exam/midterm.html) |
-| **Final project · Your FoodBridge app** | Weeks 9–10 | [Notebook](notebooks/Final_Project.ipynb) | [PDF](/slides/Final_Project_Brief.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Final_Project.ipynb) |
+| **Final project · Build your own information system** | Weeks 7–10 | [Notebook](notebooks/Final_Project.ipynb) | [PDF](/slides/Final_Project_Brief.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Final_Project.ipynb) |
 | **Python Basics · Quick lookup (optional)** | any week | [Notebook](notebooks/Python_Basics.ipynb) | — | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Python_Basics.ipynb) |
 | **Research 4 · Lists, dictionaries and objects, side by side (optional)** | after Research 4 | [Notebook](notebooks/Research_4.ipynb) | — | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Research_4.ipynb) |
-| **On Final Project** (quick summary) | Weeks 8–10 | [Final project guide](FINAL_PROJECT.md) | [PDF](/slides/On_Final_Project.pdf) | — |
+| **On Final Project** (quick summary) | Weeks 7–10 | [Final project guide](FINAL_PROJECT.md) | [PDF](/slides/On_Final_Project.pdf) | — |
 | **Orientation** (first class) | Week 1 | [Course guide](COURSE_GUIDE.md) | [PDF](/slides/Orientation.pdf) | — |
 
 ## Course information
@@ -78,7 +78,7 @@ New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea o
 - [Assessment](ASSESSMENT.md): how you are graded, and the rules for AI tools
 - [Research tasks](RESEARCH.md): the six short research tasks and when they are shared
 - [Sample answers](SAMPLE_ANSWERS.md): full-mark sample answers to the research tasks, to read after you submit
-- [Final project](FINAL_PROJECT.md): your FoodBridge app in two tracks (Track A with the kit, or Track B with your own app) and five parts, up to Demo day
+- [Final project](FINAL_PROJECT.md) · Choose expenses, tasks, inventory or a problem of your own. A simple working application, manual checks, a clear README and a demonstration can earn 100/100. Optional improvements can earn up to 15 bonus points.
 - [Free Python & programming reading](COURSE_LINKS.md): optional free online books (PY4E, Automate the Boring Stuff, Think Python) and Python Tutor
 - [Instructor](INSTRUCTOR.md) · [Questions and help](CONTRIBUTING.md)
 

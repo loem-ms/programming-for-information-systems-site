@@ -7,7 +7,7 @@ The course assesses what you **understand, build, test and explain**. The weight
 | Participation | 10% | Taking part in class activities and the weekly reflection form |
 | Six research tasks | 30% | 5% each: what you read or found, a concrete example, a check, and your own reasoning |
 | Individual midterm (Week 4) | 30% | Reading, writing and testing code; judging AI code; explaining a decision |
-| Final project (Weeks 7–10) | 30% | Track A (the kit) or Track B (your own app): F1–F6 running, decisions with evidence, extension or screen and tests, a short report, and Demo day |
+| Final project (Weeks 7–10) | 30% | Individual app, F1–F8, design, README and demo |
 | **Total** | **100%** | |
 
 **Submit** by email to [submit.progmis@gmail.com](mailto:submit.progmis@gmail.com), unless the instructor announces another route. Keep your own copy of everything you submit.
@@ -66,19 +66,38 @@ After you submit, a short **2–3 minute oral check**: the instructor asks about
 
 ## Final project (30%)
 
-The last component brings the whole course together: **one working FoodBridge app that you can explain**, in a short report and at Demo day. You choose **one of two tracks** in Week 9: **Track A · the kit** (`my_foodbridge/`) or **Track B · your own app** (`my_app/` from Weeks 7–8, with **Gradio** by default, or **Streamlit / tkinter** on your own PC). Both tracks show the same six features (**F1–F6**) and use the same five parts and marks.
+Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual system for a different problem in Week 7. Keep one Final Project notebook and use `my_project/` for your own code and data. [Final project](FINAL_PROJECT.md)
 
-Weeks 9 and 10 have no sessions: Week 9 is review, choosing your track, writing your **charter** and a **build studio** with three checkpoints (**CP1–CP3**); Week 10 is finish, report, **code freeze (1:40)** and **Demo day**. See the [final project guide](FINAL_PROJECT.md) for the two tracks, F1–F6, the timeline and what to hand in.
+### Proposed assessment · 100 base points
 
-| Part | Points (of 100) | Track A · the kit | Track B · your own app |
-|---|---:|---|---|
-| **1 · It runs** | 25 | your own parts pass `bridge.check("all")`, F1–F6 shown in the menu and views, zip complete | F1–F6 work on your screen, clean run from the zip, `tests.py` passes |
-| **2 · Decisions with evidence** | 20 | three changed settings (🧭), at least one on privacy or input checks and one backed by data; 6-column decision log | three named constants in `logic.py` that you chose, same conditions; 6-column decision log |
-| **3 · Extension or screen, and tests** | 20 | one extension from the menu + at least two tests in `tests.py` that can fail | the screen (rules kept in `logic.py`, none in the screen file) + at least two tests on `logic.py` that can fail |
-| **4 · The report** | 15 | `README.md`, about two pages, eight headings (drawing, user views, decisions, extension, verification log, AI use, two limits, reflection) | the same eight headings, plus: *Which library and why* and *What the library does and what I wrote* |
-| **5 · Demo day (Week 10)** | 20 | 3 minutes with your drawing and app, a live change with a prediction, and one question | the same |
+| Area | Points | Evidence for full credit |
+|---|---:|---|
+| F1 Create | 8 | Add a valid row with a unique ID. |
+| F2 Read | 8 | List saved records with clear labels. |
+| F3 Update | 8 | Edit only the chosen ID. |
+| F4 Delete or cancel | 8 | Remove or cancel the chosen row. Explain its effect on the report. |
+| F5 Persistence | 8 | Reopen the saved records after restarting. |
+| F6 Validation | 7 | Explain a rejected input and preserve the data. |
+| F7 Business rule | 8 | Apply one rule to valid data and show its effect. |
+| F8 Reporting | 10 | Calculate one correct measure with units and explain a decision. |
+| Python | 10 | Use readable names and reusable functions. Keep rules separate from controls. |
+| Usability | 5 | A user can complete the main task and see the result. |
+| Proposal, design and README | 10 | Identify a user, data and workflow. Document feedback, startup and checks. |
+| Presentation and understanding | 10 | Demonstrate, explain the code, make a small change and answer a question. |
 
-**All five parts are required**, and these points are **proposed** (awaiting university confirmation). Both tracks reach full marks the same way: strong, explained decisions and tests that can fail weigh more than size. You must be able to explain every line you hand in (for library code in Track B: what each line asks the library to do and which of your functions it calls).
+Partial credit applies independently. You can earn **100/100** using the starter, a simple text menu or Gradio. A manual check is enough. No required charts, database, AI service, original extension or student-written automated tests.
+
+### Optional bonus · up to 15 points
+
+| Improvement beyond the basics | Maximum |
+|---|---:|
+| Useful extra functionality such as export or undo | 4 |
+| Further reporting such as a comparison over time | 3 |
+| User support such as Khmer labels or accessibility | 3 |
+| Technical improvement such as useful automated tests or recovery | 3 |
+| Original solution to a specific user problem | 2 |
+
+Demonstrate and explain each improvement. Count it once. Basic and bonus scores are recorded separately. The proposed calculation adds bonus to the base and applies the university's grade cap. At a cap of 100, 85 + 5 gives 90 and 100 + 12 stays 100 with 12 bonus recorded.
 
 ## Fairness and integrity
 

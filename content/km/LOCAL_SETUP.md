@@ -1,6 +1,6 @@
 # កុំព្យូទ័រផ្ទាល់ខ្លួន (Your own PC) · ការរៀបចំបរិស្ថាននិម្មិត
 
-**ផ្លូវរៀនក្នុងថ្នាក់។** សប្ដាហ៍ទី 7 ចាប់ផ្ដើមដោយក្តារ Gradio ក្នុង Colab។ សប្ដាហ៍ទី 8 ទាញយក ZIP ពន្លា បើក terminal ក្នុងថតមេរបស់ `my_app/` ហើយប្រើ `python my_app/screen.py`។ បិទដោយ Ctrl+C មុនប្ដូរអេក្រង់។ Menu ជាជម្រើស។ ប្រើតែទិន្នន័យប្រឌិត។
+សប្ដាហ៍ទី 1–8 បង្កើត Campus FoodBridge ក្នុង `my_foodbridge/`។ ចាប់ផ្ដើមគម្រោងផ្ទាល់ខ្លួនសម្រាប់បញ្ហាផ្សេងនៅទី 7។ ប្រើ Final Project notebook ដដែល និងរក្សាកូដនិងទិន្នន័យក្នុង `my_project/`។
 
 អ្នកអាចរៀនវគ្គសិក្សាទាំងមូលនៅក្នុង **Google Colab** (ជម្រើស default នៅក្នុង browser របស់អ្នក ដោយមិនចាំបាច់ដំឡើងអ្វីទេ) ឬ **នៅលើកុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នក**។ ទំព័រនេះណែនាំអ្នកឱ្យរៀបចំកុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នកម្ដងមួយជំហាន ដោយប្រើ **បរិស្ថាននិម្មិត (virtual environment / venv)** តូចមួយ (`venv`) ដែលមិនត្រូវការសិទ្ធិអ្នកគ្រប់គ្រងម៉ាស៊ីន (administrator rights) ឡើយ។
 
@@ -12,10 +12,10 @@
 |---|---|---|
 | **អ្វីដែលត្រូវដំឡើង** | គ្មានទេ — ត្រូវការតែ web browser និងគណនី Google មួយប៉ុណ្ណោះ | Python 3.10+ និង folder វគ្គសិក្សាមួយ (ប្រហែល 10 នាទី ធ្វើតែម្ដងគត់) |
 | **Internet** | ត្រូវការនៅពេលអ្នកកំពុងធ្វើការ | ត្រូវការតែម្ដងពេលដំឡើង · បន្ទាប់ពីនោះ អ្វីៗទាំងអស់ដំណើរការដោយគ្មាន internet (offline) |
-| **កន្លែងរក្សាទុក file របស់អ្នក** | Google Drive (`MyDrive/my_foodbridge` ឬ `MyDrive/my_app`) | folder មួយលើកុំព្យូទ័រយួរដៃរបស់អ្នក (ឧទាហរណ៍ `Documents/foodbridge_course`) |
-| **កម្មវិធីតូចសប្ដាហ៍ទី 7–8 (`my_app/`)** | ដំណើរការនៅក្នុង notebook រួមទាំងអេក្រង់ Gradio | ដំណើរការទាំងក្នុង notebook **និង** ដោយផ្ទាល់ចេញពី terminal (`tests.py`, `menu.py`, `screen.py`) |
-| **Final project · អេក្រង់ Track B** | **Gradio** | **Gradio**, **Streamlit** ឬ **tkinter** |
-| **សមស្របបំផុតនៅពេល …** | អ្នកមិនចង់រៀបចំអ្វីសោះ ឬអ្នកប្រើកុំព្យូទ័ររួមគ្នា | internet របស់អ្នកដាច់ញឹកញាប់ អ្នកចង់ធ្វើការក្នុង VS Code ឬអ្នកជ្រើស Streamlit / tkinter សម្រាប់ Track B |
+| FoodBridge | MyDrive/my_foodbridge | my_foodbridge |
+| Final | MyDrive/my_project | my_project |
+| UI | Gradio | Gradio, CLI, Streamlit, tkinter |
+
 
 ប្រសិនបើអ្នកជ្រើស Colab សូមត្រឡប់ទៅ [ការរៀបចំ · ជម្រើស A](SETUP.md)។ ប្រសិនបើអ្នកជ្រើសកុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នក សូមធ្វើតាមជំហានទី 1–5 ខាងក្រោមតែម្ដងគត់។
 
@@ -170,79 +170,21 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 3. web browser របស់អ្នកនឹងបើកទំព័រក្នុងម៉ាស៊ីនមួយ ដែលរាយបញ្ជី file នៅក្នុង folder វគ្គសិក្សារបស់អ្នក។ សូមចុចលើ file `.ipynb` របស់សប្ដាហ៍នោះ។
 4. នៅពេលអ្នកធ្វើការចប់ សូមរក្សាទុក (save) notebook របស់អ្នក ត្រឡប់ទៅ terminal វិញ រួចចុច **Ctrl + C** (បន្ទាប់មកវាយ `y`) ដើម្បីបញ្ឈប់ Jupyter។
 
-### របៀបដែល setup cell ដំណើរការនៅលើកុំព្យូទ័ររបស់អ្នក
 
-ចូរ Run cell ទីមួយនៃគ្រប់ notebook (**▶ សូម run cell នេះមុនគេ (setup)**) ដូចនៅក្នុង Colab ដែរ។ នៅលើកុំព្យូទ័ររបស់អ្នក វារំលង Google Drive ពន្លា (unpack) `foodbridge_kit/` ហើយរក្សាទុក folder គម្រោងរបស់អ្នក (`my_foodbridge/` នៅសប្ដាហ៍ទី 4–6 និង Track A · `my_app/` នៅសប្ដាហ៍ទី 7–8 និង Track B) **នៅជាប់នឹង notebook ផ្ទាល់** ក្នុង folder វគ្គសិក្សារបស់អ្នក។
+## ដំណើរការពីថតមេ
 
----
+បើក notebook ក្នុងថតមេដែលមានគម្រោងទាំងពីរ។ ដំណើរការ cell រៀបចំមុន។ ពី Colab ទាញយកថតពី Drive ពន្លា និងពិនិត្យថាមានថតតែមួយជាន់។ រក្សាច្បាប់បម្រុងមុនផ្ទេរទៅ Drive វិញ។
 
-## ដំណើរការកម្មវិធីតូច (`my_app/`) ចេញពី terminal
-
-នៅសប្ដាហ៍ទី 7–8 (និង Final project **Track B · កម្មវិធីផ្ទាល់ខ្លួនរបស់អ្នក**) អ្នកបង្កើតកម្មវិធីផ្ទាល់ខ្លួនរបស់អ្នកនៅក្នុង `my_app/`។
-
-**វិធានសំខាន់៖** ត្រូវដំណើរការពាក្យបញ្ជាចេញពី **folder វគ្គសិក្សារបស់អ្នក — គឺ folder ដែលផ្ទុក `my_app/`** ជានិច្ច (កុំដំណើរការពី *ខាងក្នុង* `my_app/` ឱ្យសោះ) ដោយមាន **`(.venv)`** កំពុងដំណើរការ៖
+ជ្រើសពាក្យបញ្ជាមួយ។ ឈប់ដោយ Ctrl+C មុនប្ដូរ។
 
 ```text
-foodbridge_course/          <-- run your commands here, with (.venv) active
-  .venv/
-  requirements.txt
-  Week_08.ipynb
-  my_app/
-    logic.py
-    tests.py
-    menu.py
-    screen.py
-    screen_streamlit.py     (optional, Track B)
-    screen_tk.py            (optional, Track B)
-    offers.json
+python -m my_foodbridge.screen
+python -m my_project.app
 ```
 
-នៅពេល `(.venv)` កំពុងដំណើរការនៅក្នុង `foodbridge_course`៖
+គំរូប្រើ Gradio។ សម្រាប់ CLI ឬ tkinter សរសេរពាក្យបញ្ជាក្នុង README.md។ សម្រាប់ Streamlit អាចប្រើ `streamlit run my_project/app.py` និងកែ import តាមថត។ ប្រើទិន្នន័យប្រឌិត។
 
-- **ដំណើរការតេស្តរបស់អ្នក:**
-  ```text
-  python my_app/tests.py
-  ```
-- **ដំណើរការ menu អត្ថបទ:**
-  ```text
-  python my_app/menu.py
-  ```
-  វាយ `1`, `2`, `3`, `4` ឬ `q` ដើម្បីចាកចេញ។
-- **ដំណើរការអេក្រង់លើ browser ដោយប្រើ Gradio** (សប្ដាហ៍ទី 8 និងជម្រើស default សម្រាប់ Track B)៖
-  ```text
-  python my_app/screen.py
-  ```
-  Gradio បង្ហាញអាសយដ្ឋានក្នុងម៉ាស៊ីនមួយ ដូចជា `http://127.0.0.1:7860`។ សូមបើកអាសយដ្ឋាននោះនៅក្នុង browser របស់អ្នក។ ចុច **Ctrl + C** នៅក្នុង terminal នៅពេលអ្នកចង់បញ្ឈប់ server។
-- **ដំណើរការអេក្រង់លើ browser ដោយប្រើ Streamlit** (ជម្រើស Track B នៅលើកុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នក)៖
-  ```text
-  streamlit run my_app/screen_streamlit.py
-  ```
-  browser របស់អ្នកបើក `http://localhost:8501` (ប្រសិនបើ Streamlit សុំអ៊ីមែលនៅពេលដំណើរការលើកដំបូង សូមចុច **Enter** ដើម្បីទុកវាឱ្យទទេ)។ ចុច **Ctrl + C** នៅក្នុង terminal ដើម្បីបញ្ឈប់វា។
-- **ដំណើរការផ្ទាំងកម្មវិធីលើកុំព្យូទ័រដោយប្រើ tkinter** (ជម្រើស Track B នៅលើកុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នក · មានស្រាប់នៅក្នុង Python)៖
-  ```text
-  python my_app/screen_tk.py
-  ```
-  ផ្ទាំងកម្មវិធី (window) មួយនឹងបើកឡើងលើអេក្រង់កុំព្យូទ័រ · សូមបិទផ្ទាំងនោះ ដើម្បីបញ្ឈប់កម្មវិធី។
-
-*(ប្រសិនបើអ្នកជ្រើសរើស Final project **Track A · ប្រើ kit** ជំនួសវិញ folder របស់អ្នកគឺ `my_foodbridge/` · សូមមើលទំព័រ [ការរៀបចំ (Setup)](SETUP.md) សម្រាប់របៀបដំណើរការ `app.py`។)*
-
----
-
-## ការផ្លាស់ទី `my_app/` រវាង Google Drive និងកុំព្យូទ័ររបស់អ្នក
-
-ដោយសារ `my_app/` គឺគ្រាន់តែជា folder ធម្មតាមួយដែលមាន file `.py` និង `.json` អ្នកអាចផ្លាស់ទីវាទៅមកបានទាំងសងខាង៖
-
-- **ពី Colab (Google Drive) មកកុំព្យូទ័ររបស់អ្នក:**
-  1. នៅក្នុង Colab setup cell នៃសប្ដាហ៍ទី 7–8 រក្សាទុក file របស់អ្នកក្នុង Google Drive នៅក្រោម `MyDrive/my_app`។
-  2. បើក [Google Drive](https://drive.google.com/) នៅក្នុង browser របស់អ្នក ចុចកណ្ដុរស្ដាំលើ folder **`my_app`** រួចចុច **Download**។
-  3. ពន្លា (unzip) file `.zip` ដែលបានទាញយក រួចដាក់ folder `my_app` ចូលទៅក្នុង folder `foodbridge_course` របស់អ្នក។
-  4. ពិនិត្យឱ្យច្បាស់ថា `logic.py` ស្ថិតនៅផ្ទាល់ក្នុង `foodbridge_course/my_app/logic.py` (មិនមែននៅត្រួតគ្នាពីរជាន់ជា `my_app/my_app/logic.py` នោះទេ)។
-- **ពីកុំព្យូទ័ររបស់អ្នក ត្រឡប់ទៅ Colab (Google Drive) វិញ:**
-  1. បើក [Google Drive](https://drive.google.com/) (`MyDrive`)។
-  2. ប្រសិនបើមិនទាន់មាន `MyDrive/my_app` ទេ សូមអូស folder `my_app` ពីកុំព្យូទ័ររបស់អ្នក ទម្លាក់ចូលក្នុង `MyDrive`។ ប្រសិនបើមានវារួចហើយ សូមបើក `MyDrive/my_app` រួច upload file `.py` និង `.json` ដែលអ្នកបានកែថ្មី ចូលទៅក្នុងនោះ (ជ្រើស **Replace existing files**)។
-  3. បើក notebook របស់អ្នកនៅក្នុង Colab ហើយ Run setup cell។
-
----
+[Final Project](FINAL_PROJECT.md)
 
 ## ការបិទចាកចេញ និងការត្រឡប់មកធ្វើការនៅលើកក្រោយ
 
@@ -270,6 +212,5 @@ foodbridge_course/          <-- run your commands here, with (.venv) active
 | `Cannot find empty port` ឬ `Address already in use` | មាន server របស់ Gradio, Streamlit ឬ Jupyter ពីមុន កំពុងដំណើរការនៅឡើយ នៅក្នុងផ្ទាំង terminal ឬ cell នៃ notebook ផ្សេងទៀត។ សូមរក terminal នោះ រួចចុច **Ctrl + C** (ឬបិទផ្ទាំង terminal នោះ) បន្ទាប់មកដំណើរការពាក្យបញ្ជារបស់អ្នកម្ដងទៀត។ |
 | Windows Defender Firewall ឬ firewall របស់ macOS លោតផ្ទាំងសួរ នៅពេលចាប់ផ្ដើម Gradio, Streamlit ឬ Jupyter | កម្មវិធីរបស់អ្នកត្រូវការភ្ជាប់តែជាមួយ browser នៅលើ **កុំព្យូទ័រយួរដៃរបស់អ្នកផ្ទាល់** ប៉ុណ្ណោះ (`127.0.0.1` / `localhost`)។ ប្រសិនបើអ្នកគ្មានសិទ្ធិអ្នកគ្រប់គ្រងម៉ាស៊ីនទេ សូមចុច **Cancel** — អាសយដ្ឋានក្នុងម៉ាស៊ីននៅលើ browser របស់អ្នកនៅតែដំណើរការធម្មតា។ នៅលើកុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នក ប្រសិនបើអ្នកចុច **Allow** សូមធីកតែ **Private networks** ប៉ុណ្ណោះ (កុំធីក Public networks នៅពេលប្រើ Wi-Fi ហាងកាហ្វេ ឬសាលាឱ្យសោះ)។ |
 | `ModuleNotFoundError: No module named 'tkinter'` (ឬ `'_tkinter'`) | ប្រព័ន្ធ Linux ខ្លះ (និង Python ពី Homebrew នៅលើ macOS) ដាក់កញ្ចប់ `tkinter` ដាច់ដោយឡែក។ **Ubuntu / Debian Linux:** `sudo apt install python3-tk`។ **Fedora:** `sudo dnf install python3-tkinter`។ **macOS:** ដំឡើង Python ពី [python.org/downloads](https://www.python.org/downloads/) (ដែលមានភ្ជាប់ `tkinter` មកជាមួយស្រាប់) ឬដំណើរការ `brew install python-tk` ប្រសិនបើអ្នកបានប្រើ Homebrew។ |
-| `can't open file '.../my_app/tests.py'` ឬរកមិនឃើញ `my_app/offers.json` | terminal របស់អ្នកកំពុងស្ថិតនៅខុស folder (ឧទាហរណ៍ នៅខាងក្នុង `my_app/` ផ្ទាល់ ឬនៅក្នុង home folder របស់អ្នក)។ សូមប្រើ `cd` ដើម្បីចូលទៅកាន់ folder វគ្គសិក្សារបស់អ្នក — គឺ folder ដែល **ផ្ទុក** `my_app/` — រួចដំណើរការ `python my_app/tests.py` ពីទីនោះ។ |
 
 នៅតែមិនទាន់ដោះស្រាយបាន? សូមមើល [សំណួរ និងជំនួយ (English)](../CONTRIBUTING.md)។
