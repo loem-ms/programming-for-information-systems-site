@@ -1,0 +1,9 @@
+# requirements.txt · the libraries for Programming for Information Systems on your own PC
+# Install them inside your virtual environment:   pip install -r requirements.txt
+gradio
+streamlit
+notebook
+matplotlib
+# Safety net for Python 3.9 (please install Python 3.10 or newer if you can).
+# Without this line, "import gradio" fails on Python 3.9 with: cannot import name 'HfFolder'.
+huggingface_hub<1.0; python_version < "3.10"

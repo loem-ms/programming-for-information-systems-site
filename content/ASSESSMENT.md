@@ -7,7 +7,7 @@ The course assesses what you **understand, build, test and explain**. The weight
 | Participation | 10% | Taking part in class activities and the weekly reflection form |
 | Six research tasks | 30% | 5% each: what you read or found, a concrete example, a check, and your own reasoning |
 | Individual midterm (Week 4) | 30% | Reading, writing and testing code; judging AI code; explaining a decision |
-| Final project (Weeks 5–10) | 30% | Your working system, your decisions with evidence, one extension with its tests, a short report, and Demo day |
+| Final project (Weeks 7–10) | 30% | Track A (the kit) or Track B (your own app): F1–F6 running, decisions with evidence, extension or screen and tests, a short report, and Demo day |
 | **Total** | **100%** | |
 
 **Submit** by email to [submit.progmis@gmail.com](mailto:submit.progmis@gmail.com), unless the instructor announces another route. Keep your own copy of everything you submit.
@@ -66,17 +66,19 @@ After you submit, a short **2–3 minute oral check**: the instructor asks about
 
 ## Final project (30%)
 
-The last component brings the whole course together: your own `my_foodbridge/` folder, a working system with your own decisions and one extension of your own, explained in a short report and presented at Demo day. It starts in Week 5 with a three-line project journal at the end of each week, continues with choosing your extension (Week 8) and a project charter (Week 9), and ends with the code freeze and Demo day in Week 10. See the [final project guide](FINAL_PROJECT.md) for the five parts, the timeline, the extension menu and what to submit.
+The last component brings the whole course together: **one working FoodBridge app that you can explain**, in a short report and at Demo day. You choose **one of two tracks** in Week 9: **Track A · the kit** (`my_foodbridge/`) or **Track B · your own app** (`my_app/` from Weeks 7–8, with **Gradio** by default, or **Streamlit / tkinter** on your own PC). Both tracks show the same six features (**F1–F6**) and use the same five parts and marks.
 
-| Part | What is assessed | Points (of 100) |
-|---|---|---:|
-| **1 · It runs** | your parts pass `bridge.check("all")`, your menu works, your zip is complete | 25 |
-| **2 · Make it yours** | three settings you changed (one about privacy or input checks, one backed by data), each with a decision-log row with evidence | 20 |
-| **3 · My extension** | one extension from the menu that works, with at least two tests in `tests.py` that can fail | 20 |
-| **4 · The report** | `README.md`, about two pages: a drawing of your system, what each user sees, your decision log, your extension, your verification log, how you used AI, two known limits and a reflection | 15 |
-| **5 · Demo day (Week 10)** | 3 minutes with your system poster, a live change asked by the instructor, and one question | 20 |
+Weeks 9 and 10 have no sessions: Week 9 is review, choosing your track, writing your **charter** and a **build studio** with three checkpoints (**CP1–CP3**); Week 10 is finish, report, **code freeze (1:40)** and **Demo day**. See the [final project guide](FINAL_PROJECT.md) for the two tracks, F1–F6, the timeline and what to hand in.
 
-All five parts are required, and these points are proposed (see above). A small system with strong, well-explained decisions and one well-tested extension scores higher than a big one with weak reasons.
+| Part | Points (of 100) | Track A · the kit | Track B · your own app |
+|---|---:|---|---|
+| **1 · It runs** | 25 | your own parts pass `bridge.check("all")`, F1–F6 shown in the menu and views, zip complete | F1–F6 work on your screen, clean run from the zip, `tests.py` passes |
+| **2 · Decisions with evidence** | 20 | three changed settings (🧭), at least one on privacy or input checks and one backed by data; 6-column decision log | three named constants in `logic.py` that you chose, same conditions; 6-column decision log |
+| **3 · Extension or screen, and tests** | 20 | one extension from the menu + at least two tests in `tests.py` that can fail | the screen (rules kept in `logic.py`, none in the screen file) + at least two tests on `logic.py` that can fail |
+| **4 · The report** | 15 | `README.md`, about two pages, eight headings (drawing, user views, decisions, extension, verification log, AI use, two limits, reflection) | the same eight headings, plus: *Which library and why* and *What the library does and what I wrote* |
+| **5 · Demo day (Week 10)** | 20 | 3 minutes with your drawing and app, a live change with a prediction, and one question | the same |
+
+**All five parts are required**, and these points are **proposed** (awaiting university confirmation). Both tracks reach full marks the same way: strong, explained decisions and tests that can fail weigh more than size. You must be able to explain every line you hand in (for library code in Track B: what each line asks the library to do and which of your functions it calls).
 
 ## Fairness and integrity
 

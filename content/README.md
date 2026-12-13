@@ -28,16 +28,16 @@ The ten weeks follow the story of that notebook. Each week replaces one weakness
 - **Week 4 — [Functions you can trust · Your first files · Midterm](notebooks/Week_04.ipynb)** · One function, one job: the parts are built as small functions you can test and trust, moved into your first system files, and the Midterm checks what you have learned so far.
 - **Week 5 — [Checking input](notebooks/Week_05.ipynb)** · Never trust input: a wrong or incomplete offer is refused at the door, instead of being copied into the book and causing trouble later.
 - **Week 6 — [Lifecycles](notebooks/Week_06.ipynb)** · Make wrong states hard to reach: an offer can only move through the steps that make sense, so a promise cannot quietly jump to the wrong state.
-- **Week 7 — [Saving and history](notebooks/Week_07.ipynb)** · Never lose data: the day no longer disappears when the book is closed, and the history shows what was promised to whom.
-- **Week 8 — [Reports, screens and a first chart](notebooks/Week_08.ipynb)** · Right information for the right person: the coordinator sees the full report and a first chart, while the public board shows no private phone numbers.
-- **Week 9 — [Assemble and analyse](notebooks/Week_09.ipynb)** · Separate what changes from what stays: you analyse a semester of data for patterns and connect your files into one working system (menu and browser screen).
-- **Week 10 — [Verify, hand over, present](notebooks/Week_10.ipynb)** · Verify before you trust: you test the finished system and hand it over, so the next coordinator can run the busy morning without you.
+- **Week 7 — [Your own app: data, files and order](notebooks/Week_07.ipynb)** · Start with a service queue. Call your Week 4–6 files, finish sorting and counting in `my_app/logic.py`, then reopen saved data.
+- **Week 8 — [Modules, menus and a browser screen](notebooks/Week_08.ipynb)** · Use a repair desk to learn imports and callbacks. Add a menu choice and a Gradio button. Download your app or continue in Colab.
+- **Week 9 — [Review and build studio](notebooks/Week_09.ipynb)** · Final track, charter, checkpoints: in one long class you review Weeks 1–8, choose Track A (the kit) or Track B (your own app), write a half-page charter and build your app through three checkpoints in the build studio.
+- **Week 10 — [Finish, report, Demo day](notebooks/Week_10.ipynb)** · Verify before you trust: you verify your app from a clean run, finish your `README.md` report, submit one zip at the code freeze and present your work on Demo day.
 
 ## Start here
 
 1. **Set up once.** Read the [setup guide](SETUP.md). Google Colab works in the browser with nothing to install.
 2. **Open your week.** Click **Open in Colab** in the table below, then **File → Save a copy in Drive** before you change anything.
-3. **Run the setup cell**, then work through Sessions 1–3 and the Finish checklist.
+3. **Run the setup cell**, then work through the week's sections and checklist.
 4. **Look for ⭐ and ⭐⭐.** ⭐ is core work for everyone. ⭐⭐ is optional, for when you want to go further.
 
 New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea of the course, the system you will build and the ten design principles.
@@ -52,10 +52,10 @@ New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea o
 | **4** · Functions you can trust · Your first files · Midterm | One function, one job | [Notebook](notebooks/Week_04.ipynb) | [PDF](/slides/Week_04_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_04.ipynb) | [.ipynb](/downloads/Week_04.ipynb) |
 | **5** · Checking input | Never trust input | [Notebook](notebooks/Week_05.ipynb) | [PDF](/slides/Week_05_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_05.ipynb) | [.ipynb](/downloads/Week_05.ipynb) |
 | **6** · Lifecycles | Make wrong states hard to reach | [Notebook](notebooks/Week_06.ipynb) | [PDF](/slides/Week_06_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_06.ipynb) | [.ipynb](/downloads/Week_06.ipynb) |
-| **7** · Saving and history | Never lose data | [Notebook](notebooks/Week_07.ipynb) | [PDF](/slides/Week_07_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_07.ipynb) | [.ipynb](/downloads/Week_07.ipynb) |
-| **8** · Reports, screens and a first chart | Right information for the right person | [Notebook](notebooks/Week_08.ipynb) | [PDF](/slides/Week_08_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_08.ipynb) | [.ipynb](/downloads/Week_08.ipynb) |
-| **9** · Assemble and analyse | Separate what changes from what stays | [Notebook](notebooks/Week_09.ipynb) | [PDF](/slides/Week_09_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_09.ipynb) | [.ipynb](/downloads/Week_09.ipynb) |
-| **10** · Verify, hand over, present | Verify before you trust | [Notebook](notebooks/Week_10.ipynb) | [PDF](/slides/Week_10_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_10.ipynb) | [.ipynb](/downloads/Week_10.ipynb) |
+| **7** · Your own app: data, files and order | Never lose data | [Notebook](notebooks/Week_07.ipynb) | [PDF](/slides/Week_07_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_07.ipynb) | [.ipynb](/downloads/Week_07.ipynb) |
+| **8** · Modules, menus and a browser screen | Separate what changes from what stays | [Notebook](notebooks/Week_08.ipynb) | [PDF](/slides/Week_08_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_08.ipynb) | [.ipynb](/downloads/Week_08.ipynb) |
+| **9** · Review and build studio | Final track, charter, checkpoints | [Notebook](notebooks/Week_09.ipynb) | [PDF](/slides/Week_09_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_09.ipynb) | [.ipynb](/downloads/Week_09.ipynb) |
+| **10** · Finish, report, Demo day | Verify before you trust | [Notebook](notebooks/Week_10.ipynb) | [PDF](/slides/Week_10_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_10.ipynb) | [.ipynb](/downloads/Week_10.ipynb) |
 
 **Before you edit a notebook in Colab: click Copy to Drive (or File → Save a copy in Drive).** Every notebook unpacks the course system itself; nothing to upload. The [FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) is the complete system for running at home.
 
@@ -64,7 +64,7 @@ New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea o
 | | When | Read | Slides | Run |
 |---|---|---|---|---|
 | **Midterm · Campus Library Desk** | Week 4, Session 3 | [Exam info & PIN](MIDTERM.md) | [PDF](/slides/Midterm_Brief.pdf) | [🔒 Unlock with PIN](/exam/midterm.html) |
-| **Final project · Your FoodBridge system** | Weeks 9–10 | [Notebook](notebooks/Final_Project.ipynb) | [PDF](/slides/Final_Project_Brief.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Final_Project.ipynb) |
+| **Final project · Your FoodBridge app** | Weeks 9–10 | [Notebook](notebooks/Final_Project.ipynb) | [PDF](/slides/Final_Project_Brief.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Final_Project.ipynb) |
 | **Python Basics · Quick lookup (optional)** | any week | [Notebook](notebooks/Python_Basics.ipynb) | — | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Python_Basics.ipynb) |
 | **Research 4 · Lists, dictionaries and objects, side by side (optional)** | after Research 4 | [Notebook](notebooks/Research_4.ipynb) | — | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Research_4.ipynb) |
 | **On Final Project** (quick summary) | Weeks 8–10 | [Final project guide](FINAL_PROJECT.md) | [PDF](/slides/On_Final_Project.pdf) | — |
@@ -74,11 +74,12 @@ New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea o
 
 - [Course guide](COURSE_GUIDE.md): why this course, the ten principles, how a week works
 - [Setup](SETUP.md): Colab or your own computer
+- [Your own PC](LOCAL_SETUP.md): set up Python and a virtual environment (venv) on your own computer
 - [Assessment](ASSESSMENT.md): how you are graded, and the rules for AI tools
 - [Research tasks](RESEARCH.md): the six short research tasks and when they are shared
 - [Sample answers](SAMPLE_ANSWERS.md): full-mark sample answers to the research tasks, to read after you submit
-- [Final project](FINAL_PROJECT.md): your own system in five parts, from the Week 5 journal to Demo day
+- [Final project](FINAL_PROJECT.md): your FoodBridge app in two tracks (Track A with the kit, or Track B with your own app) and five parts, up to Demo day
 - [Free Python & programming reading](COURSE_LINKS.md): optional free online books (PY4E, Automate the Boring Stuff, Think Python) and Python Tutor
-- [Instructor](INSTRUCTOR.md) · [Course links & extra reading](COURSE_LINKS.md) · [Questions and help](CONTRIBUTING.md)
+- [Instructor](INSTRUCTOR.md) · [Questions and help](CONTRIBUTING.md)
 
 *Campus FoodBridge is fictional. All organisations, people and numbers in this course are invented.*

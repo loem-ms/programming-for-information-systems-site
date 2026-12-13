@@ -14,8 +14,10 @@ This file is generated from tools/site_validate.py in the authoring workspace.
 import argparse
 import builtins
 import contextlib
+import importlib
 import io
 import json
+import linecache
 import os
 import re
 import subprocess
@@ -28,7 +30,11 @@ from pathlib import Path
 PUBLIC_REPO = "loem-ms/programming-for-information-systems-site"
 FORM = "https://docs.google.com/forms/d/e/1FAIpQLSdM6P3ZrTaTwMAEcwZNa6-4Wl-ebus3ClRLIZinsTr4kXOBaA/viewform"
 COLAB = "https://colab.research.google.com/github/" + PUBLIC_REPO + "/blob/main/content/"
-SITE_ASSETS = "https://loem-ms.github.io/programming-for-information-systems-site/assets/"
+SITE_URL = "https://loem-ms.github.io/programming-for-information-systems-site/"
+SITE_ROOT = SITE_URL.rstrip("/")
+SITE_ASSETS = SITE_URL + "assets/"
+STATIC_PREFIXES = ("slides/", "downloads/", "assets/", "wip/", "exam/")
+UI_LIBRARIES = ("gradio", "streamlit")
 FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,}|:{3,})(.*)$")      # CommonMark: at most 3 spaces of indentation
 ANIM_SRC = re.compile(re.escape(SITE_ASSETS) + r"anim/(?:km/)?[A-Za-z0-9_]+\.html")
 ANIM_PAGE = re.compile(r"(?:km/)?[A-Za-z0-9_]+\.html")
@@ -51,6 +57,14 @@ def toc_files(nodes):
         if "file" in node:
             yield node["file"]
         yield from toc_files(node.get("children", []))
+
+
+def page_slug(page):
+    return re.sub(r"[_\s]+", "-", Path(page).with_suffix("").as_posix().lower())
+
+
+def site_page_slugs(pages):
+    return {""} | {page_slug(page) for page in pages[1:]} if pages else set()
 
 
 def markdown_of(path):
@@ -120,7 +134,35 @@ def check_anim_link(content, path, url, kind):
                 kind + " is missing in " + path.name + ": " + url)
 
 
-def check_links(content, path):
+def check_site_link(content, path, target, page_slugs):
+    if target.startswith(SITE_ASSETS + "anim/"):
+        check_anim_link(content, path, target, "Link to an animation")
+        return
+    if target.startswith(SITE_ASSETS):
+        rest = target[len(SITE_ASSETS):].split("?")[0]
+        if "%" in rest or any(part in ("", ".", "..") for part in rest.split("/")):
+            require(False, "Link to a site asset with an unusual path in " + path.name + ": " + target)
+        else:
+            require((content / "assets" / rest).is_file(),
+                    "Link to a missing site asset in " + path.name + ": " + target)
+        return
+    rest = (target[len(SITE_URL):] if target.startswith(SITE_URL) else "").split("?")[0]
+    if rest.startswith(STATIC_PREFIXES):
+        if "%" in rest or any(part in ("", ".", "..") for part in rest.split("/")):
+            require(False, "Link to a site file with an unusual path in " + path.name + ": " + target)
+        else:
+            require((content / rest).is_file(), "Link to a missing site file in " + path.name + ": " + target)
+        return
+    if page_slugs is not None:
+        slug = rest[:-1] if rest.endswith("/") else rest
+        require(slug in page_slugs, "Link to a missing site page in " + path.name + ": " + target)
+
+
+def check_links(content, path, page_slugs=None):
+    content_root = content.resolve()
+    if page_slugs is None and (content_root.parent / "myst.yml").is_file():
+        book = json.loads((content_root.parent / "myst.yml").read_text())
+        page_slugs = site_page_slugs(list(toc_files(book["project"]["toc"])))
     text = markdown_of(path)
     for source in iframe_sources(text):           # animations: only pages of this site, and they must exist
         check_anim_link(content, path, source, "Embedded page")
@@ -133,26 +175,25 @@ def check_links(content, path):
             continue
         if target.startswith("http"):
             require(not PRIVATE.search(target), "Link to the private repository in " + path.name + ": " + target)
-            if target.startswith(SITE_ASSETS + "anim/"):
-                check_anim_link(content, path, target, "Link to an animation")
-            elif target.startswith(SITE_ASSETS):
-                rest = target[len(SITE_ASSETS):].split("?")[0]
-                if "%" in rest or any(part in ("", ".", "..") for part in rest.split("/")):
-                    require(False, "Link to a site asset with an unusual path in " + path.name + ": " + target)
-                else:
-                    require((content / "assets" / rest).is_file(),
-                            "Link to a missing site asset in " + path.name + ": " + target)
+            if target == SITE_ROOT or target.startswith((SITE_URL, SITE_ROOT + "?")):
+                check_site_link(content, path, target, page_slugs)
             if "docs.google.com/forms" in target:
                 require(target == FORM, "Unapproved form link in " + path.name + ": " + target)
             if target.startswith(COLAB):
                 require((content / target[len(COLAB):]).is_file(), "Colab button to a missing file: " + target)
             continue
         if target.startswith("/"):
-            require((content / target.lstrip("/")).is_file(), "Broken static link in " + path.name + ": " + target)
+            rest = target[1:]
+            if "%" in rest or not rest.startswith(STATIC_PREFIXES) or any(part in ("", ".", "..") for part in rest.split("/")):
+                require(False, "Broken static link in " + path.name + ": " + target)
+            else:
+                require((content / rest).is_file(), "Broken static link in " + path.name + ": " + target)
         elif target.startswith("data:"):
             continue
         else:
-            require((path.parent / target).resolve().is_file(), "Broken link in " + path.name + ": " + target)
+            resolved = (path.parent / target).resolve()
+            require(content_root in resolved.parents and resolved.is_file(),
+                    "Broken link in " + path.name + ": " + target)
 
 
 class _Resources(HTMLParser):
@@ -279,37 +320,97 @@ def write_file(source):
         file.write(body)
 
 
+def _is_ui_module(name):
+    return name in UI_LIBRARIES or any(name.startswith(lib + ".") for lib in UI_LIBRARIES)
+
+
+def _module_file(module):
+    return module.__dict__.get("__file__") if hasattr(module, "__dict__") else None
+
+
+def _module_paths(module):
+    paths = module.__dict__.get("__path__") if hasattr(module, "__dict__") else None
+    if paths is None or isinstance(paths, (str, bytes)):
+        return ()
+    return getattr(paths, "_path", paths)
+
+
+def _inside_run(path, run_folder):
+    if not isinstance(path, str) or not path:
+        return False
+    if not os.path.isabs(path):
+        return True
+    real = os.path.realpath(path)
+    return real == run_folder or real.startswith(run_folder + os.sep)
+
+
 def run_notebook(path):
-    """Run every code cell in a fresh folder. Return a problem message or None."""
+    """Run every non-ui code cell in a fresh folder. Return a problem message or None."""
     notebook = json.loads(path.read_text())
     namespace = {"__name__": "__main__"}
-    here = os.getcwd()
+    here, original_path = os.getcwd(), list(sys.path)
+    original_input = builtins.input
+    saved_ui = {name: sys.modules[name] for name in list(sys.modules) if _is_ui_module(name)}
+    cached_cells = []
+    run_folder = "//none"
 
     def no_input(prompt=""):
         raise RuntimeError("input() was called while running all cells")
 
     fake_matplotlib()
-    with tempfile.TemporaryDirectory() as folder:
-        os.chdir(folder)
-        original_input, builtins.input = builtins.input, no_input
-        try:
-            for number, cell in enumerate(notebook["cells"]):
-                if cell["cell_type"] != "code":
-                    continue
-                source = "".join(cell["source"])
-                try:
-                    with contextlib.redirect_stdout(io.StringIO()):
-                        if source.lstrip().startswith("%%writefile"):
-                            write_file(source)
-                        else:
-                            exec(compile(source, path.name + " cell " + str(number), "exec"), namespace)
-                except Exception as error:
-                    return "cell " + str(number) + ": " + type(error).__name__ + ": " + str(error)
-        finally:
-            builtins.input = original_input
-            if "bridge" in namespace and hasattr(namespace["bridge"], "stop_web"):
-                namespace["bridge"].stop_web()
-            os.chdir(here)
+    for name in set(UI_LIBRARIES) | set(saved_ui):
+        sys.modules[name] = None
+    builtins.input = no_input
+    try:
+        with tempfile.TemporaryDirectory() as folder:
+            run_folder = os.path.realpath(folder)
+            os.chdir(folder)
+            try:
+                for number, cell in enumerate(notebook["cells"]):
+                    if cell["cell_type"] != "code" or "ui" in cell.get("metadata", {}).get("tags", []):
+                        continue                  # a ui cell opens a screen and waits for a person: never run here
+                    source = "".join(cell["source"])
+                    if not source.strip():
+                        continue
+                    filename = "<" + path.stem + "-cell-" + str(number) + ">"
+                    linecache.cache[filename] = (len(source), None, source.splitlines(True), filename)
+                    cached_cells.append(filename)
+                    try:
+                        sink = io.StringIO()
+                        with contextlib.redirect_stdout(sink), contextlib.redirect_stderr(sink):
+                            if source.lstrip().startswith("%%writefile"):
+                                write_file(source)
+                            else:
+                                exec(compile(source, filename, "exec"), namespace)
+                    except Exception as error:
+                        return "cell " + str(number) + ": " + type(error).__name__ + ": " + str(error)
+            finally:
+                if "bridge" in namespace and hasattr(namespace["bridge"], "stop_web"):
+                    try:
+                        namespace["bridge"].stop_web()
+                    except Exception:
+                        pass
+                os.chdir(here)
+    finally:
+        os.chdir(here)
+        builtins.input = original_input
+        for filename in cached_cells:
+            linecache.cache.pop(filename, None)
+        to_remove = [
+            name for name, module in list(sys.modules.items())
+            if name == "foodbridge" or name.startswith("foodbridge.")
+            or _inside_run(_module_file(module), run_folder)
+            or any(_inside_run(p, run_folder) for p in _module_paths(module))
+        ]
+        sys.path[:] = original_path
+        for name in to_remove:
+            sys.modules.pop(name, None)
+        for name in [m for m in list(sys.modules) if _is_ui_module(m)]:
+            sys.modules.pop(name, None)
+        sys.modules.update(saved_ui)
+        for entry in [e for e in list(sys.path_importer_cache) if _inside_run(e, run_folder)]:
+            del sys.path_importer_cache[entry]
+        importlib.invalidate_caches()
     return None
 
 
@@ -335,11 +436,12 @@ def validate(folder, html=None, log=None, run=True):
     book = json.loads((folder / "myst.yml").read_text())
     require(book["site"]["template"] == "book-theme", "Use the standard MyST book theme")
     pages = list(toc_files(book["project"]["toc"]))
+    page_slugs = site_page_slugs(pages)
     for page in pages:
         require((folder / page).is_file(), "Page in myst.yml is missing: " + page)
     for path in sorted(content.rglob("*")):
         if path.suffix in (".md", ".ipynb"):
-            check_links(content, path)
+            check_links(content, path, page_slugs)
             if path.suffix == ".md":
                 require(not INSTRUCTOR.search(path.read_text()), "Instructor material in " + path.name)
     site_notebooks, downloads = [], []
@@ -379,13 +481,14 @@ def validate(folder, html=None, log=None, run=True):
         html = html.resolve()
         require((html / "index.html").is_file(), "MyST HTML entry point is missing")
         for page in pages[1:]:
-            slug = re.sub(r"[_\s]+", "-", Path(page).with_suffix("").as_posix().lower())
+            slug = page_slug(page)
             require((html / slug / "index.html").is_file(), "Missing rendered page: " + slug)
         for static in ("slides", "downloads", "assets", "wip", "exam"):
             for path in (content / static).rglob("*"):
                 if path.is_file():
-                    require((html / static / path.relative_to(content / static)).is_file(),
-                            "Static file missing from the build: " + static + "/" + path.name)
+                    relative = path.relative_to(content / static)
+                    require((html / static / relative).is_file(),
+                            "Static file missing from the build: " + static + "/" + relative.as_posix())
     if log:
         markers = ("⛔", "Duplicate identifier", "No target for internal reference", "Cross reference target was not found")
         issues = [line for line in log.read_text().splitlines() if any(m in line for m in markers)]

@@ -1,8 +1,15 @@
 # ការរៀបចំ (Setup)
 
-អ្នកត្រូវការតែ web browser មួយ និងគណនី Google មួយប៉ុណ្ណោះ។ notebook នីមួយៗមានច្បាប់ចម្លងនៃប្រព័ន្ធវគ្គសិក្សានៅក្នុងខ្លួនវា។ ដូច្នេះ **មិនចាំបាច់ install អ្វីទាំងអស់ ហើយមិនចាំបាច់ upload file ណាមួយទេ**។
+សូមអានទំព័រនេះ មុនពេលអ្នកបើក notebook ដំបូងរបស់អ្នក ហើយត្រឡប់មកទំព័រនេះវិញ នៅពេលណាដែល notebook មិនដំណើរការ។
 
-សូមអានទំព័រនេះ មុនពេលអ្នកបើក notebook ដំបូងរបស់អ្នក។ សូមត្រឡប់មកទំព័រនេះវិញ នៅពេល notebook មិនដំណើរការ។ និស្សិតភាគច្រើនប្រើជម្រើស A។ ជម្រើស B មានសម្រាប់អ្នកដែលចូលចិត្តធ្វើការដោយគ្មាន internet (offline)។
+## តើអ្នកនឹងធ្វើការនៅឯណា? Colab (ជម្រើសណែនាំ / default) ឬកុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នក
+
+អ្នកអាចរៀនវគ្គសិក្សាទាំងមូលនៅក្នុង web browser របស់អ្នកជាមួយ **Google Colab** ឬធ្វើការដោយគ្មាន internet (offline) នៅលើ **កុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នក**៖
+
+- **Google Colab (ជម្រើសណែនាំ / default, ជម្រើស A ខាងក្រោម):** អ្នកត្រូវការតែ web browser មួយ និងគណនី Google មួយប៉ុណ្ណោះ។ notebook នីមួយៗមានច្បាប់ចម្លងនៃប្រព័ន្ធវគ្គសិក្សានៅក្នុងខ្លួនវាស្រាប់ ដូច្នេះ **មិនចាំបាច់ install អ្វីទាំងអស់ ហើយមិនចាំបាច់ upload file ណាមួយទេ**។ វាដំណើរការសម្រាប់គ្រប់សប្ដាហ៍ កម្មវិធីតូច `my_app/` នៅសប្ដាហ៍ទី 7–8 (រួមទាំង Gradio) និងផ្លូវទាំងពីរនៃ Final project។
+- **កុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នក ([ការណែនាំតាមជំហានអំពីបរិស្ថាននិម្មិត](LOCAL_SETUP.md)):** អ្នកដំឡើង Python 3.10 ឬថ្មីជាងនេះ តែម្ដងគត់ ហើយបង្កើតបរិស្ថាននិម្មិត (virtual environment / venv) តូចមួយក្នុង folder វគ្គសិក្សាតែមួយ ដោយមិនត្រូវការសិទ្ធិអ្នកគ្រប់គ្រងម៉ាស៊ីន (administrator rights) ទេ។ សូមជ្រើសរើសវិធីនេះ ប្រសិនបើអ្នកចូលចិត្តធ្វើការដោយគ្មាន internet ចង់ដំណើរការ file `.py` ក្នុង VS Code ឬក្នុង terminal ឬចង់បង្កើត Final project **Track B · កម្មវិធីផ្ទាល់ខ្លួនរបស់អ្នក** (ផ្លូវ B) ដោយប្រើ **Streamlit** ឬ **tkinter** (ក៏ដូចជា Gradio)។
+
+អ្នកអាចប្ដូរនៅពេលក្រោយបាន៖ ទំព័រ [កុំព្យូទ័រផ្ទាល់ខ្លួន (Your own PC)](LOCAL_SETUP.md) បង្ហាញពីរបៀបផ្លាស់ទី folder របស់អ្នក រវាង Google Drive និងកុំព្យូទ័រយួរដៃរបស់អ្នក។
 
 ## ជម្រើស A · Google Colab (ណែនាំ)
 
@@ -16,32 +23,22 @@
 
 - ប្រសិនបើ Colab ប្រាប់ថា runtime ត្រូវបាន reset ឬដាច់ការតភ្ជាប់ (disconnected) សូម Run setup cell ម្ដងទៀត។ បន្ទាប់មក សូម Run cell ដែលអ្នកត្រូវការ។
 - នៅពេលអ្នកច្រឡំ សូមប្រើ **Runtime → Restart session and run all**។ វា Run អ្វីៗទាំងអស់ឡើងវិញពីដំបូង តាមលំដាប់។
-- **ចាប់ពីសប្ដាហ៍ទី 4 តទៅ** setup cell នឹងសុំភ្ជាប់ Google Drive ដើម្បីឱ្យ folder `my_foodbridge/` របស់អ្នក ត្រូវបានរក្សាទុកនៅក្នុង `MyDrive/my_foodbridge` ហើយនៅជាមួយអ្នកពីសប្ដាហ៍មួយទៅសប្ដាហ៍មួយ។ ប្រសិនបើអ្នកមិនអនុញ្ញាតឱ្យភ្ជាប់ Drive ទេ Colab នឹងរក្សា `my_foodbridge/` ក្នុង folder បណ្ដោះអាសន្ន សម្រាប់តែ session Colab បច្ចុប្បន្នប៉ុណ្ណោះ — វា **បាត់ទៅវិញនៅពេល runtime ដាច់ការតភ្ជាប់** (សូមទាញយកច្បាប់ចម្លង ឬភ្ជាប់ Drive វិញ ប្រសិនបើអ្នកចង់រក្សាទុក file របស់អ្នក)។ ចំណែក notebook របស់អ្នកផ្ទាល់ មានសុវត្ថិភាពក្នុង Drive ជានិច្ច បន្ទាប់ពីអ្នករក្សាទុកច្បាប់ចម្លង។
+- **ចាប់ពីសប្ដាហ៍ទី 4 តទៅ** setup cell នឹងសុំភ្ជាប់ Google Drive ដើម្បីឱ្យ folder `my_foodbridge/` របស់អ្នក (ឬ `my_app/` នៅសប្ដាហ៍ទី 7–8) ត្រូវបានរក្សាទុកនៅក្នុង `MyDrive/` ហើយនៅជាមួយអ្នកពីសប្ដាហ៍មួយទៅសប្ដាហ៍មួយ។ ប្រសិនបើអ្នកមិនអនុញ្ញាតឱ្យភ្ជាប់ Drive ទេ Colab នឹងរក្សា folder នោះក្នុងទីតាំងបណ្ដោះអាសន្ន សម្រាប់តែ session បច្ចុប្បន្នប៉ុណ្ណោះ — វា **បាត់ទៅវិញនៅពេល runtime ដាច់ការតភ្ជាប់** (សូមទាញយកច្បាប់ចម្លង ឬភ្ជាប់ Drive វិញ ប្រសិនបើអ្នកចង់រក្សាទុក file របស់អ្នក)។ ចំណែក notebook របស់អ្នកផ្ទាល់ មានសុវត្ថិភាពក្នុង Drive ជានិច្ច បន្ទាប់ពីអ្នករក្សាទុកច្បាប់ចម្លង។
 - បច្ចុប្បន្ន Colab ប្រើ Python 3.13 (បានពិនិត្យនៅខែវិច្ឆិកា ឆ្នាំ 2026)។ វគ្គសិក្សានេះដំណើរការជាមួយ Python ណាក៏បាន ចាប់ពី 3.9 ឡើងទៅ។ ដូច្នេះ Colab កំណែថ្មីជាងនេះ ក៏មិនអីដែរ។
 
 ## ជម្រើស B · កុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នក
 
-ប្រសិនបើអ្នកមិនអាចប្រើ Colab បានទេ notebook ដដែលនេះ ក៏ដំណើរការនៅលើកុំព្យូទ័រផ្ទាល់ខ្លួនរបស់អ្នកបានដែរ។ សូមប្រើជម្រើសនេះ ប្រសិនបើអ្នកចូលចិត្តធ្វើការដោយគ្មាន internet (offline)។
+ប្រសិនបើអ្នកចូលចិត្តធ្វើការដោយគ្មាន internet (offline) ឬចង់ដំណើរការ file របស់អ្នកចេញពី terminal ឬ VS Code សូមធ្វើតាម **[កុំព្យូទ័រផ្ទាល់ខ្លួន · ការរៀបចំបរិស្ថាននិម្មិត](LOCAL_SETUP.md)**។ ជាសង្ខេប៖
 
-1. Install **Python 3** កំណែចុងក្រោយពី [python.org](https://www.python.org/downloads/) (កំណែណាក៏បាន ចាប់ពី 3.9 ឡើងទៅ ក៏ប្រើបានដែរ)។
-2. Install Jupyter និង matplotlib៖ បើក terminal ហើយ Run `python -m pip install notebook matplotlib` (នៅលើកុំព្យូទ័រខ្លះ ត្រូវប្រើ `python3 -m pip install notebook matplotlib`)។ `matplotlib` ត្រូវបានប្រើសម្រាប់គូរក្រាហ្វ (chart) ក្នុងសប្ដាហ៍ទី 5–9។
-3. នៅទំព័រដើមរបស់វគ្គសិក្សា សូមប្រើ **Download** ដើម្បីរក្សាទុក file `.ipynb` របស់សប្ដាហ៍នោះ ក្នុង folder មួយ។
-4. ក្នុង terminal នៅ folder នោះ សូម Run `python -m notebook` ហើយបើក file នោះ។
-5. ចូរ Run setup cell។ វាបង្កើត folder `foodbridge_kit` (ហើយចាប់ពីសប្ដាហ៍ទី 4 តទៅ ក៏បង្កើត folder `my_foodbridge` របស់អ្នកដែរ) នៅជាប់នឹង notebook។
-
-VS Code ជាមួយ extension Python និង Jupyter ក៏ប្រើបានដែរ៖ បើក file `.ipynb` ហើយជ្រើសរើស kernel Python 3។
+1. ដំឡើង **Python 3.10 ឬថ្មីជាងនេះ** ពី [python.org](https://www.python.org/downloads/) (នៅលើ Windows សូមធីក **"Add python.exe to PATH"**)។
+2. បង្កើត folder វគ្គសិក្សាមួយ បង្កើត និងបើកដំណើរការ (activate) បរិស្ថាននិម្មិត (`.venv`) ហើយដំឡើង [`requirements.txt`](/downloads/local/requirements.txt) (ឬដំណើរការ script រៀបចំដោយចុចតែម្ដង ដែលជាជម្រើសបន្ថែមនៅលើទំព័រនោះ)។
+3. នៅ [ទំព័រដើមរបស់វគ្គសិក្សា](README.md) សូមប្រើ **ទាញយក (Download)** (`.ipynb`) ដើម្បីរក្សាទុក notebook របស់សប្ដាហ៍នោះក្នុង folder វគ្គសិក្សារបស់អ្នក បន្ទាប់មកបើកវាក្នុង **VS Code** (ដោយជ្រើស kernel `.venv`) ឬដោយប្រើ `jupyter notebook`។
+4. ចូរ Run setup cell។ វាបង្កើត `foodbridge_kit/` (ព្រមទាំង folder `my_foodbridge/` ឬ `my_app/` របស់អ្នក) នៅជាប់នឹង notebook។
 
 ## Final project នៅផ្ទះ (ស្រេចចិត្ត)
 
-Final project របស់អ្នក គឺជា folder `my_foodbridge/` ផ្ទាល់ខ្លួនរបស់អ្នក។ ដើម្បី run វានៅក្រៅ notebook៖
-
-1. ទាញយក (download) folder នោះ (Google Drive → ចុចកណ្ដុរស្ដាំលើ `my_foodbridge` → **Download**) ហើយពន្លា (unzip) វា។
-2. បើក terminal នៅក្នុង folder `my_foodbridge/`។
-3. Run `python app.py` (ប្រើ `python3` នៅលើ Mac ឬ Linux) រួចវាយ `1`, `2`, `3` ឬ `q`។
-
-Web app (`bridge.start_web`) ដំណើរការតែក្នុង notebook ប៉ុណ្ណោះ។
-
-[FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) គឺជាប្រព័ន្ធដដែល ជាមួយ default settings។
+- **Track A · ប្រើ kit (`my_foodbridge/`):** ដើម្បីដំណើរការ folder kit របស់អ្នកនៅក្រៅ notebook សូមទាញយក (download) `my_foodbridge` ពី Google Drive ពន្លា (unzip) វា បើក terminal នៅក្នុង `my_foodbridge/` ហើយដំណើរការ `python app.py` (ប្រើ `python3` នៅលើ Mac ឬ Linux) រួចវាយ `1`, `2`, `3`, `4` ឬ `q` (បូកនឹង `6` ប្រសិនបើផ្នែកបន្ថែមរបស់អ្នកបានបន្ថែមជម្រើស `"6"`)។ (`bridge.start_web` របស់ kit ដំណើរការនៅក្នុង notebook។) [FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) គឺជាប្រព័ន្ធគំរូយោង ជាមួយតម្លៃ default settings។
+- **Track B · កម្មវិធីផ្ទាល់ខ្លួនរបស់អ្នក (`my_app/`):** ដើម្បីដំណើរការ `tests.py`, `menu.py` ឬអេក្រង់ Gradio, Streamlit ឬ tkinter នៅលើកុំព្យូទ័រយួរដៃរបស់អ្នក សូមធ្វើតាមទំព័រ [កុំព្យូទ័រផ្ទាល់ខ្លួន (Your own PC)](LOCAL_SETUP.md)។
 
 ## ពេលមានបញ្ហា
 
