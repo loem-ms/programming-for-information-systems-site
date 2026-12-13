@@ -23,8 +23,8 @@ You can switch later: [Your own PC](LOCAL_SETUP.md) shows how to move your folde
 
 - For project notebooks, run only the indicated cells in order.
 - Restart the session after editing imported modules. Run only the setup and launch steps you need.
-- Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual system for a different problem in Week 7. Keep one Final Project notebook and use `my_project/` for your own code and data.
-- Colab currently uses Python 3.13 (checked in November 2026). The course works with any Python from 3.9 on, so a newer Colab version is fine.
+- Weeks 1–3 use notebook cells. From Week 4, check which files were kept or created in `my_foodbridge/`.
+- A saved notebook keeps the code you typed. A restart clears variables. Save your project files separately.
 
 ## Option B · Your own PC
 
@@ -35,22 +35,26 @@ If you prefer working offline or running your files from a terminal or VS Code, 
 3. On the [course home](README.md), use **Download** (`.ipynb`) to save the week's notebook into your course folder, then open it in **VS Code** (selecting the `.venv` kernel) or with `jupyter notebook`.
 4. Run the notebook in the parent folder containing your project.
 
-## The final project at home (optional)
+## Keep your work between weeks
 
-[PC · Gradio, CLI, Streamlit, tkinter](LOCAL_SETUP.md) · [Final Project](FINAL_PROJECT.md)
+| When | What to keep | Where it goes |
+|---|---|---|
+| Weeks 1–3 | Your weekly notebooks, especially the functions from Weeks 2 and 3 | Drive or one course folder on your PC |
+| Weeks 4–6 | `rules.py` and `records.py`, then `data_model.py` and `lifecycle.py` | One `my_foodbridge/` folder |
+| Weeks 7–8 | The same folder, now with a screen, actions, storage and a report | `my_foodbridge/` |
+| Weeks 7–10 | One [Final Project notebook](notebooks/Final_Project.ipynb) for planning and review, plus the individual app | `my_project/` for your own code, fictional data and README |
+
+**In Weeks 4–8** use the folder cells when you reach the case. The first connects the folder. The second keeps existing files and creates missing ones. Open the editor, save your changes and run Check. A starter with TODO comments still needs your work.
 
 ## When something goes wrong
 
-Most problems have a quick fix. Find what you see in the table and do what it says.
-
 | What you see | What to do |
 |---|---|
-| `NameError: name 'bridge' is not defined` | Run the setup cell first. |
-| A name you defined is "not defined" | Run the cell that defines it, or use **Restart session and run all**. |
-| A check shows ❌ | Read the 💡 hint under it. The check never stops your notebook; fix and run again. |
-| `⚠️ your … fell back to the default` | Your function crashed or returned something unexpected; the system used its own rule. Read the message. |
-| `bridge.show()` marks a file with `🔧` (model version) | Either that file is not in `my_foodbridge/` yet, or it has a Python error. Check the problem note in `bridge.show()`, check that you saved the file in `my_foodbridge/` (**Ctrl+S** / **Cmd+S**), and fix any syntax or contract error shown. |
-| `my_foodbridge/` does not appear in the **Files** panel | Run the setup cell first, then click the **Refresh** button at the top of Colab's **Files** panel. |
-| The setup cell shows a new version number | Fine: a newer course version was unpacked. Your `my_foodbridge/` folder was kept. |
+| `check_step` or `check_work` is undefined | Run the first preparation cell, then your exercise and its Check. |
+| Check gives a hint | Change your code, rerun the definition, then run Check again. |
+| `ModuleNotFoundError` | Reconnect the folder. Open the notebook from the parent folder. Check spelling and the .py extension. |
+| An old result after editing | Save the file tab. Restart the session, reconnect the folder and reimport. Read the path printed by `__file__`. |
+| Drive could not connect | Download your work before disconnecting. Keep a backup before moving files. |
+| A screen will not start | Close a previous demo and run the installation cell. Try the direct function call while you work. |
 
-Still stuck? See [questions and help](CONTRIBUTING.md).
+[PC setup and run commands](LOCAL_SETUP.md) · [Final Project](FINAL_PROJECT.md)

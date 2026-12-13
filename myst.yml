@@ -87,7 +87,7 @@
         "children": [
           {
             "file": "content/notebooks/Python_Basics.ipynb",
-            "title": "Python Basics (optional)"
+            "title": "Python Basics"
           },
           {
             "file": "content/ASSESSMENT.md",
@@ -205,7 +205,7 @@
             "children": [
               {
                 "file": "content/km/notebooks/Python_Basics.ipynb",
-                "title": "Python Basics (ស្រេចចិត្ត)"
+                "title": "Python Basics"
               },
               {
                 "file": "content/km/ASSESSMENT.md",

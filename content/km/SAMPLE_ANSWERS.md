@@ -6,4 +6,4 @@
 |---|---|---|---|---|
 | R4 | របៀបដែល app ពិតៗរក្សាទុក record: list, dictionary និង object | [PDF](/downloads/research/R4_sample_answer.pdf) | [PDF](/downloads/km/research/R4_sample_answer.pdf) | [list, dictionary និង object ដាក់ប្រៀបធៀបគ្នា](notebooks/Research_4.ipynb) |
 
-ចម្លើយគំរូបន្ថែមទៀត នឹងត្រូវដាក់នៅទីនេះ។ កិច្ចការទាំងអស់មាននៅក្នុងទំព័រ [កិច្ចការស្រាវជ្រាវ](RESEARCH.md) ហើយលក្ខណៈវិនិច្ឆ័យដាក់ពិន្ទុ មាននៅក្នុងទំព័រ [ការវាយតម្លៃ](ASSESSMENT.md)។
+ក្រោយប្រគល់ រកការអះអាងមួយ វិធីពិនិត្យ និងសេចក្ដីសន្និដ្ឋានពីភស្តុតាង។ ប្ដូរឧទាហរណ៍ក្នុង [R4](notebooks/Research_4.ipynb) ទៅការខ្ចីសៀវភៅ។ ចុះបើខ្ចីពីរមានចំណងជើងដូចគ្នា? មើល [កិច្ចការស្រាវជ្រាវ](RESEARCH.md) និង [ការវាយតម្លៃ](ASSESSMENT.md)។

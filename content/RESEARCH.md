@@ -19,6 +19,9 @@ R3 is the only research task set in the midterm week, and it is set after the mi
 
 The six tasks follow the course journey. R1 and R2 test the ideas of the first weeks against a real system. R3–R6 come one week early: you meet the concept in your research, and then you use it in the next week's notebook.
 
+**Where to start** · Keep your task open next to [Python Basics](notebooks/Python_Basics.ipynb). R3 uses 08–09, R4 uses 05 and 13, and R5 uses 11–12. The Week 7 project proposal is a separate activity from R6.
+
+
 ## R1 · A real information system
 
 *From [Week 1 · What is an information system?](notebooks/Week_01.ipynb).*

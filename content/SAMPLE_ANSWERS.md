@@ -6,4 +6,4 @@ Full-mark sample answers for the research tasks. Read one after you submit your 
 |---|---|---|---|---|
 | R4 | How real apps keep records: lists, dictionaries and objects | [PDF](/downloads/research/R4_sample_answer.pdf) | [PDF](/downloads/km/research/R4_sample_answer.pdf) | [Lists, dictionaries and objects, side by side](notebooks/Research_4.ipynb) |
 
-More sample answers will be listed here. The tasks are on [research tasks](RESEARCH.md), and the marking criteria are in [assessment](ASSESSMENT.md).
+After submission, identify one claim in the sample, one passage that checks it and one conclusion drawn from the evidence. Then change the example in the [R4 notebook](notebooks/Research_4.ipynb) to a library loan. What changes when two loans have the same title? See [research tasks](RESEARCH.md) and [assessment](ASSESSMENT.md).
