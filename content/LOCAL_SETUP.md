@@ -1,6 +1,6 @@
 # Your own PC · Virtual environment setup
 
-Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual system for a different problem in Week 7. Keep one Final Project notebook and use `my_project/` for your own code and data.
+Begin with everyday decisions. By Week 6 you can check a form, find one record and control a change. Weeks 7–8 turn those files into a working FoodBridge app. Apply the same skills to your own topic and demonstrate it in Week 10.
 
 You can take the whole course in **Google Colab** (the default, in your browser, with nothing to install) or **on your own PC**. This page walks you through setting up your own PC step by step, using a small **virtual environment (`venv`)** that needs no administrator rights.
 

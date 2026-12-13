@@ -30,7 +30,7 @@ A fictional university volunteer team collects surplus food from **donors** (bak
 - Volunteers **pick up** and **deliver** the food. Every change is kept in a **history**.
 - The coordinator sees a full report; the public sees a board with no private data.
 
-In Week 1 you run the finished system. From Week 2, you build one part of it each week. Each part has a **customisation point**: a decision only you can make, such as when a team is needed, which categories are allowed, or what the public can see. By Week 10, your system is different from everyone else's, and you can explain why.
+Begin with everyday decisions. By Week 6 you can check a form, find one record and control a change. Weeks 7–8 turn those files into a working FoodBridge app. Apply the same skills to your own topic and demonstrate it in Week 10.
 
 ## Ten principles: the course in one table
 
@@ -40,8 +40,8 @@ Each principle is a habit of a responsible developer. Together they help you che
 |---|---|---|
 | 1 | **Clear names and units** | Code is read by people: a name should say what a value means and in what unit. |
 | 2 | **Explicit rules** | Name your numbers, cover every case, and test the boundary. |
-| 3 | **One record per real thing** | Each thing gets one record and one unique ID; do not store the same fact twice. |
-| 4 | **One function, one job** | Return values instead of printing them; test normal, edge and odd cases. |
+| 3 | **One record per event** | A stable ID lets a person find the same record even after sorting. |
+| 4 | **One function, one job** | Give a result back to the caller. Check what happens at the limit. |
 | 5 | **Never trust input** | Check at the door, explain problems in plain words, change nothing when input is bad. |
 | 6 | **Make wrong states hard to reach** | Allow only the moves that make sense; keep the rule next to the data. |
 | 7 | **Never lose data** | Save safely, keep a history, and be able to explain what happened. |
@@ -49,20 +49,25 @@ Each principle is a habit of a responsible developer. Together they help you che
 | 8 | **Separate what changes from what stays** | Keep decisions (settings, rules) apart from machinery (storage, screens). |
 | 8–10 | **Verify before you trust** | Tests, clean runs and code review, especially for code written by AI. |
 
-Weeks 1–6 each have a **⚖️ Good or risky?** exercise: two versions of code that both run. You decide which is better and explain why, using that week's principle and naming who would be harmed.
+Use the principles to explain a choice. For example, omitting a unit can make a correct total useless to the person booking transport.
 
 ## The ten weeks
 
-Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual system for a different problem in Week 7. Keep one Final Project notebook and use `my_project/` for your own code and data.
+| When | What to keep | Where it goes |
+|---|---|---|
+| Weeks 1–3 | Your weekly notebooks, especially the functions from Weeks 2 and 3 | Drive or one course folder on your PC |
+| Weeks 4–6 | `rules.py` and `records.py`, then `data_model.py` and `lifecycle.py` | One `my_foodbridge/` folder |
+| Weeks 7–8 | The same folder, now with a screen, actions, storage and a report | `my_foodbridge/` |
+| Weeks 7–10 | One [Final Project notebook](notebooks/Final_Project.ipynb) for planning and review, plus the individual app | `my_project/` for your own code, fictional data and README |
 
 | Week | Topic | Focus | Practical work | Decision or deliverable |
 |---|---|---|---|---|
-| 1 | [What is an information system?](notebooks/Week_01.ipynb) | values, names, types, f-strings | an offer summary | the system's name |
-| 2 | [Rules and decisions](notebooks/Week_02.ipynb) | comparisons, `if`/`elif`/`else`, a first function | `pickup_label`, `urgency` | team size, urgency hours |
-| 3 | [Records and data](notebooks/Week_03.ipynb) | lists, dictionaries, `for` loops, totals | `total_portions`, `find_offer` | food categories |
-| 4 | [Functions you can trust · Your first files · **Midterm**](notebooks/Week_04.ipynb) | `def`, `return`, docstrings, `assert` tests, creating `.py` files | `rules.py`, `records.py` (`open_portions`) | rule constants in `rules.py` |
-| 5 | [Checking input](notebooks/Week_05.ipynb) | string methods, `int()`, exceptions, `try`/`except`, an error list, returning two values | `data_model.py`: `clean_offer` | limits and required fields |
-| 6 | [Lifecycles](notebooks/Week_06.ipynb) | dict of lists, `in`, `.get()`, `while` loops, reading a class | `lifecycle.py`: `ALLOWED_MOVES`, `can_move` | whether approval is required |
+| 1 | [What is an information system?](notebooks/Week_01.ipynb) | Receipt and units | Compute a quantity and label it | What does the coordinator need to know? |
+| 2 | [Rules and decisions](notebooks/Week_02.ipynb) | Comparisons and functions | Choose a pickup and priority | What happens at the limit? |
+| 3 | [Records and data](notebooks/Week_03.ipynb) | Lists, records and loops | Find an ID and total portions | Which rows belong in the report? |
+| 4 | [Functions you can trust · Your first files · **Midterm**](notebooks/Week_04.ipynb) | Parameters, return values and imports | Move two sets of functions into files | Individual midterm in Session 3 |
+| 5 | [Checking input](notebooks/Week_05.ipynb) | Text, exceptions and validation | Send clean data to a rule | Which values should the user correct? |
+| 6 | [Lifecycles](notebooks/Week_06.ipynb) | Lookups, totals and state changes | Connect four modules for one offer | Which changes are allowed? |
 | 7 | [Files, modules and your first Gradio app](notebooks/Week_07.ipynb) | Files, CRUD and direct imports | Register and save an offer using Gradio | Research 6 and one-page proposal |
 | 8 | [Finish FoodBridge and start your project](notebooks/Week_08.ipynb) | Review ideas and integrate the app | Finish FoodBridge, then spend 90 minutes on your system | First working version |
 | 9 | [Develop your own system](notebooks/Week_09.ipynb) | Build, review and improve | Demonstrate F1–F8 and test with a partner | Finish the README and rehearse |
@@ -72,15 +77,9 @@ Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual sys
 
 Each week lasts 270 minutes. From Week 7, keep one Final Project notebook alongside the weekly materials.
 
-In **Weeks 4–6**, every week has the same shape:
+In the first six weeks, begin with a small everyday problem. Read a short example, change it and run the prepared Check. Then use the idea for FoodBridge. A Check gives a hint when a result is wrong. You can try again. Bring your own reasoning to the class discussion.
 
-| Part | What happens |
-|---|---|
-| **Class warm-up** | Share your research task in small groups (Weeks 2, 3 and 5–8). |
-| **Session 1 · Understand** | One information-systems idea, then four or five Python concepts. Each one is **explained** (what it is, why it exists, how Python runs it, where you meet it in real apps), shown in a short **example** that you **predict** before you run, and practised in a **✍️ Try it**. From the second Try it, you write some of the test cases yourself. You finish with three **🔁 Explain it back** questions. |
-| **Session 2 · Practise, then look under the hood** | First you practise: this week's ticket, model it on paper, a short ladder (puzzle → code). Then, together with the instructor, you look **under the hood**: how this week's file works and what happens if something changes, and **⚖️ Good or risky?** |
-| **Session 3 · Build and decide** | Write this week's file in `my_foodbridge/`, check it (✅/❌), see your system (`bridge.show`), make **your decision** with evidence from data, and write three lines in your **📓 project journal**. |
-| **Finish** | A checklist, **📚 Read more** (a Python Basics section and one chapter of a free book), the research task (if any) and a look at next week. |
+**Week 4** ends with the individual midterm. **Week 6** ends with four saved files working together. The next step is to save the records themselves and let a user change them on a screen.
 
 In Weeks 7–8 use the prepared practice checks. Week 9 is a three-session development workshop. Week 10 ends with 160 minutes of presentations.
 

@@ -4,30 +4,22 @@
 
 **Campus FoodBridge · Instructor: [Mengsay Loem](https://loem-ms.github.io/) · English-language course for beginners**
 
-## The morning the notebook failed
+Begin with everyday decisions. By Week 6 you can check a form, find one record and control a change. Weeks 7–8 turn those files into a working FoodBridge app. Apply the same skills to your own topic and demonstrate it in Week 10.
 
-It is 8:10 on a busy morning at Campus FoodBridge, a university volunteer team that collects surplus food and delivers it to community partners. The phone keeps ringing. Sunrise Bakery has bread rolls that must be collected within two hours, a canteen has cooked rice, and a market stall has vegetables. As always, the coordinator writes each offer in a paper notebook.
+**New to programming?** Start with [Setup](SETUP.md) and [Week 1](notebooks/Week_01.ipynb). Use [Python Basics](notebooks/Python_Basics.ipynb) whenever a line is unclear.
 
-By 8:40 the page is full. A phone number is written twice, one offer is squeezed into the margin and lost, and nobody can tell which partner was promised what. The food is real and the partners are waiting, but the paper notebook cannot keep up.
-
-This course replaces that notebook. Week by week, you build a small information system that does what the notebook could not.
-
-AI can now write a lot of code, and it gets better every year. But an AI cannot take responsibility for what a system does to people. The person who decides to use the code, or who chooses the rules and the approach, is responsible. In this course you learn Python basics so you can **read code, test it and judge it**, because you cannot take responsibility for code you do not understand. Each week you build one part of a small information system and make **your own decisions** about it. By Week 10 you have your own working system, and you can explain every choice in it.
-
-**No programming background is needed.**
-
-Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual system for a different problem in Week 7. Keep one Final Project notebook and use `my_project/` for your own code and data.
+**Continuing from the earlier Week 6?** Keep your existing `my_foodbridge/`. Research 5, its readings and the Week 7 discussion are unchanged. You can review the [earlier notebooks](https://github.com/loem-ms/programming-for-information-systems-site/tree/cf31db4ab7c1ff3ee53eb33bdfbc5c8bf80854b4/content/downloads) and [earlier slides](https://github.com/loem-ms/programming-for-information-systems-site/tree/cf31db4ab7c1ff3ee53eb33bdfbc5c8bf80854b4/content/slides).
 
 ## How the course flows
 
-The ten weeks follow the story of that notebook. Each week replaces one weakness of the paper notebook with one part of the system, and each part brings one principle with it.
+A campus volunteer team needs to collect food before time runs out. Learn each Python idea on a familiar example, then use it to help the team.
 
-- **Week 1 — [What is an information system?](notebooks/Week_01.ipynb)** · Clear names and units: you meet the finished system and learn to name things clearly, so nothing is a scribble that only one person understands.
-- **Week 2 — [Rules and decisions](notebooks/Week_02.ipynb)** · Explicit rules: the decisions the coordinator kept in her head are written down as rules that are stated plainly and tested.
-- **Week 3 — [Records and data](notebooks/Week_03.ipynb)** · One record per real thing: every offer gets one record of its own, so no phone number is written twice and no offer is lost in a margin.
-- **Week 4 — [Functions you can trust · Your first files · Midterm](notebooks/Week_04.ipynb)** · One function, one job: the parts are built as small functions you can test and trust, moved into your first system files, and the Midterm checks what you have learned so far.
-- **Week 5 — [Checking input](notebooks/Week_05.ipynb)** · Never trust input: a wrong or incomplete offer is refused at the door, instead of being copied into the book and causing trouble later.
-- **Week 6 — [Lifecycles](notebooks/Week_06.ipynb)** · Make wrong states hard to reach: an offer can only move through the steps that make sense, so a promise cannot quietly jump to the wrong state.
+- **Week 1 · [What is an information system?](notebooks/Week_01.ipynb)** · Receipt and units · Compute a quantity and label it · What does the coordinator need to know?
+- **Week 2 · [Rules and decisions](notebooks/Week_02.ipynb)** · Comparisons and functions · Choose a pickup and priority · What happens at the limit?
+- **Week 3 · [Records and data](notebooks/Week_03.ipynb)** · Lists, records and loops · Find an ID and total portions · Which rows belong in the report?
+- **Week 4 · [Functions you can trust · Your first files · Midterm](notebooks/Week_04.ipynb)** · Parameters, return values and imports · Move two sets of functions into files · Individual midterm in Session 3
+- **Week 5 · [Checking input](notebooks/Week_05.ipynb)** · Text, exceptions and validation · Send clean data to a rule · Which values should the user correct?
+- **Week 6 · [Lifecycles](notebooks/Week_06.ipynb)** · Lookups, totals and state changes · Connect four modules for one offer · Which changes are allowed?
 - **Week 7 · [Files, modules and your first Gradio app](notebooks/Week_07.ipynb)** · Files, CRUD and direct imports · Register and save an offer using Gradio · Research 6 and one-page proposal
 - **Week 8 · [Finish FoodBridge and start your project](notebooks/Week_08.ipynb)** · Review ideas and integrate the app · Finish FoodBridge, then spend 90 minutes on your system · First working version
 - **Week 9 · [Develop your own system](notebooks/Week_09.ipynb)** · Build, review and improve · Demonstrate F1–F8 and test with a partner · Finish the README and rehearse
@@ -35,12 +27,12 @@ The ten weeks follow the story of that notebook. Each week replaces one weakness
 
 ## Start here
 
-1. **Set up once.** Read the [setup guide](SETUP.md). Google Colab works in the browser with nothing to install.
-2. **Open your week.** Click **Open in Colab** in the table below, then **File → Save a copy in Drive** before you change anything.
-3. **Run the setup cell**, then work through the week's sections and checklist.
-4. **Look for ⭐ and ⭐⭐.** ⭐ is core work for everyone. ⭐⭐ is optional, for when you want to go further.
-
-New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea of the course, the system you will build and the ten design principles.
+| When | What to keep | Where it goes |
+|---|---|---|
+| Weeks 1–3 | Your weekly notebooks, especially the functions from Weeks 2 and 3 | Drive or one course folder on your PC |
+| Weeks 4–6 | `rules.py` and `records.py`, then `data_model.py` and `lifecycle.py` | One `my_foodbridge/` folder |
+| Weeks 7–8 | The same folder, now with a screen, actions, storage and a report | `my_foodbridge/` |
+| Weeks 7–10 | One [Final Project notebook](notebooks/Final_Project.ipynb) for planning and review, plus the individual app | `my_project/` for your own code, fictional data and README |
 
 ## Weekly materials
 
@@ -57,7 +49,7 @@ New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea o
 | **9** · Develop your own system | Test with a user | [Notebook](notebooks/Week_09.ipynb) | [PDF](/slides/Week_09_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_09.ipynb) | [.ipynb](/downloads/Week_09.ipynb) |
 | **10** · Deliver and present | Verify before you trust | [Notebook](notebooks/Week_10.ipynb) | [PDF](/slides/Week_10_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_10.ipynb) | [.ipynb](/downloads/Week_10.ipynb) |
 
-**Before you edit a notebook in Colab: click Copy to Drive (or File → Save a copy in Drive).** Every notebook unpacks the course system itself; nothing to upload. The [FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) is the complete system for running at home.
+**Before you edit a notebook in Colab: click Copy to Drive (or File → Save a copy in Drive).** Weeks 1–3 use only notebook cells. Start your project folder in Week 4. The [FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) is an optional reference. Your workshop files live in `my_foodbridge/`.
 
 ## Midterm, final project and reference
 
@@ -65,7 +57,7 @@ New here? Read the [course guide](COURSE_GUIDE.md) first: it explains the idea o
 |---|---|---|---|---|
 | **Midterm · Campus Library Desk** | Week 4, Session 3 | [Exam info & PIN](MIDTERM.md) | [PDF](/slides/Midterm_Brief.pdf) | [🔒 Unlock with PIN](/exam/midterm.html) |
 | **Final project · Build your own information system** | Weeks 7–10 | [Notebook](notebooks/Final_Project.ipynb) | [PDF](/slides/Final_Project_Brief.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Final_Project.ipynb) |
-| **Python Basics · Quick lookup (optional)** | any week | [Notebook](notebooks/Python_Basics.ipynb) | — | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Python_Basics.ipynb) |
+| **Python Basics · Examples and research readings** | any week | [Notebook](notebooks/Python_Basics.ipynb) | — | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Python_Basics.ipynb) |
 | **Research 4 · Lists, dictionaries and objects, side by side (optional)** | after Research 4 | [Notebook](notebooks/Research_4.ipynb) | — | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Research_4.ipynb) |
 | **On Final Project** (quick summary) | Weeks 7–10 | [Final project guide](FINAL_PROJECT.md) | [PDF](/slides/On_Final_Project.pdf) | — |
 | **Orientation** (first class) | Week 1 | [Course guide](COURSE_GUIDE.md) | [PDF](/slides/Orientation.pdf) | — |

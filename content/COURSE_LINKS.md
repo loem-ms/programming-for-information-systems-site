@@ -25,9 +25,19 @@ The final project demonstration is in **Week 10**. Read the [final project guide
 
 If a private repository or notebook link shows "not found", you may be signed in to the wrong GitHub account or may not have accepted the invitation yet. Email [submit.progmis@gmail.com](mailto:submit.progmis@gmail.com) if access is still missing. Do not make assessed work public to solve an access problem.
 
-## Free Python & programming reading (optional)
+## Find the right example
 
-Nothing here is required — the weekly notebooks and the [Python Basics notebook](notebooks/Python_Basics.ipynb) cover everything you need for class and assessments. If you want extra explanations, practice, or a free online book to read at your own pace, start with one of these beginner-friendly resources:
+| Question | Course material | What to try |
+|---|---|---|
+| Why does the loop skip a row? | [Python Basics](notebooks/Python_Basics.ipynb) 05–07 | Trace two different IDs on paper or use Python Tutor with fictional data. |
+| What is the difference between a record and an object? | [R4 comparison](notebooks/Research_4.ipynb) | Follow the same value through all three examples. |
+| Where is my data after a restart? | [Research tasks](RESEARCH.md) · R5 | Read sections 11–12 and one of the assigned chapters. |
+| How does a click run my code? | [Week 7](notebooks/Week_07.ipynb) and [Week 8](notebooks/Week_08.ipynb) | Call the function directly. Find the same inputs and outputs on screen. |
+| How can I check my own app? | [Final Project](notebooks/Final_Project.ipynb) · M4–M6 | Check a change to one record, its saved value and its effect on a report. |
+
+## Free books and tools
+
+For R3–R6 follow the assigned reading in [Research tasks](RESEARCH.md). For extra practice choose a single resource below.
 
 | Resource | Best for | Cost |
 |---|---|---|
