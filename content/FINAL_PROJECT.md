@@ -1,6 +1,6 @@
 # Final Project · Build your own information system
 
-Open the [Final Project notebook](notebooks/Final_Project.ipynb) in Week 7. **Week 7 · Save a copy in Drive.** Keep this one notebook through Week 10. Edit the answer cells as you go. Reuse skills and code from FoodBridge for a different problem. Use fictional data and credit your sources. Complete the basics for **100 points**. Bonus is optional.
+Open the [Final Project notebook](notebooks/Final_Project.ipynb) in Week 7. **Week 7** · In Colab, choose Save a copy in Drive. On PC, save one local copy. Keep using it through Week 10. Edit the answer cells as you go. Apply skills from FoodBridge to a different problem. Use fictional data and credit your sources. The base rubric totals **100 points**. Bonus work is optional.
 
 | Milestone | When | Evidence |
 |---|---|---|
@@ -43,7 +43,9 @@ You may propose another topic. Keep one user, one kind of record and one decisio
 
 ### Set up your project
 
-Run the connection cell each session. In Colab, allow Drive access for your own copy. Find `my_project` in Files. On PC use a fresh parent folder. Run `start_project()` once if using the starter. It creates only missing files. Back up first if you have a folder with the same name. If you already use a custom project, skip the starter and use your own launch instructions.
+Run the connection cell each session. In Colab allow Drive access. In Files, find `my_project`. On PC keep the Final, Week 9 and Week 10 notebooks together in the **same parent folder** beside `my_project`. Check the printed path. If you expected files and see an empty folder, check the location before you continue.
+
+For the starter, run `start_project()` once. It creates missing files and preserves your edits. An earlier layout can look different. Keep your existing `app.py`. If you built your own app, skip the starter and follow your launch steps.
 
 The single-user starter runs in Colab or locally with Gradio. From the parent folder on PC use `python -m pip install gradio` and `python -m my_project.app`. A CLI, Streamlit, tkinter or other working interface can earn the same marks.
 
@@ -58,7 +60,7 @@ The single-user starter runs in Colab or locally with Gradio. From the parent fo
 | reports.py | Function heading | Decide what you will measure |
 | README.md | Prompts | Record your design and run steps |
 
-Run the form, add a record and check the file. Try invalid input. Close and reopen to verify saved rows.
+An empty list is normal on the first run. Launch Gradio in the notebook. Choose **Add**, enter Lunch and `5000`, then click **Run**. Note the ID in **Saved records**. Try a blank item. Choose **List → Run** and confirm the rejected row is absent. Close and reopen the app, then check the ID again. Adapt this example to your topic.
 
 **My first version** · A saved ID … A rejected value … What I found after restart …
 
@@ -80,7 +82,7 @@ Use the [Final Project notebook](notebooks/Final_Project.ipynb) for setup, devel
 |---|---:|---|
 | F1 Create | 8 | Add a valid row with a unique ID. |
 | F2 Read | 8 | List saved records with clear labels. |
-| F3 Update | 8 | Edit only the chosen ID. |
+| F3 Update | 8 | Change only the selected record. Keep its ID. |
 | F4 Delete or cancel | 8 | Remove or cancel the chosen row. Explain its effect on the report. |
 | F5 Persistence | 8 | Reopen the saved records after restarting. |
 | F6 Validation | 7 | Explain a rejected input and preserve the data. |
@@ -91,7 +93,7 @@ Use the [Final Project notebook](notebooks/Final_Project.ipynb) for setup, devel
 | Proposal, design and README | 10 | Identify a user, data and workflow. Document feedback, startup and checks. |
 | Presentation and understanding | 10 | Demonstrate, explain the code, make a small change and answer a question. |
 
-Partial credit applies independently. You can earn **100/100** using the starter, a simple text menu or Gradio. A manual check is enough. No required charts, database, AI service, original extension or student-written automated tests.
+F1–F8 total **65 points**. Python, usability, documentation and the presentation total **35**. Each area earns credit separately. You can earn **100/100** with the starter, a simple text menu or Gradio. Manual verification is enough. Charts, databases, AI services, extensions and automated tests are optional.
 
 ### Optional bonus · up to 15 points
 
@@ -109,10 +111,10 @@ Demonstrate and explain each improvement. Count it once. Basic and bonus scores 
 
 Use a fresh copy and fictional data. Record expected and actual results in README.md.
 
-1. Add one valid record and write down its ID.
+1. Keep two fictional rows with different IDs. Add one of them now and note both IDs.
 2. Reject a blank or invalid value. The list and file must stay unchanged.
-3. Find the ID in the list. Edit that row. Check another row stayed unchanged.
-4. Try a missing ID and remove or cancel one real test row.
+3. Edit the first row. Keep its ID and check the other row is unchanged.
+4. Try a missing ID. Then remove or cancel the second row so you can verify both changes after restart.
 5. Trigger your business rule on valid input. Show the opposite case too.
 6. Compute the report by hand and compare it with the app. Explain which action follows.
 7. Close and reopen the app. Verify the saved change and the removal. Try an empty list on a disposable copy.
@@ -121,7 +123,7 @@ Use a fresh copy and fictional data. Record expected and actual results in READM
 
 Save all editor tabs first. Copy your proposal, design and feedback notes into `my_project/README.md`. Include your run command, dependencies, verification, one limitation, reused code and AI use (or none). Include your own code and fictional data. Exclude personal records, credentials and unrelated files. Your working notebook stays with you.
 
-The packer checks Python syntax, JSON and ZIP integrity. Inspect the printed contents. If you use other assets, ZIP the folder manually and check those files too. Extract in a clean directory and follow the README. Download the newest ZIP from Files, rename it `Final_<StudentID>.zip` and email it to `submit.progmis@gmail.com` with the subject announced in class by 1:40. On PC you can ZIP the same folder. Keep a separate copy for the live change.
+The packer checks Python syntax, JSON and ZIP integrity. Check for your code, README and data in the printed list. If an asset is missing, ZIP the folder manually. Extract the ZIP in a fresh directory and follow the README. Download the latest ZIP from Files in Colab or find it beside the notebook on PC. Rename it `Final_<StudentID>.zip` and email it to the [course submission address](COURSE_LINKS.md) with the announced subject by 1:40 from the start of class. Use a separate copy for your demo.
 
 ### Demo day · six minutes
 

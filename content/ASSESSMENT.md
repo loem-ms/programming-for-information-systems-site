@@ -74,7 +74,7 @@ Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual sys
 |---|---:|---|
 | F1 Create | 8 | Add a valid row with a unique ID. |
 | F2 Read | 8 | List saved records with clear labels. |
-| F3 Update | 8 | Edit only the chosen ID. |
+| F3 Update | 8 | Change only the selected record. Keep its ID. |
 | F4 Delete or cancel | 8 | Remove or cancel the chosen row. Explain its effect on the report. |
 | F5 Persistence | 8 | Reopen the saved records after restarting. |
 | F6 Validation | 7 | Explain a rejected input and preserve the data. |
@@ -85,7 +85,7 @@ Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual sys
 | Proposal, design and README | 10 | Identify a user, data and workflow. Document feedback, startup and checks. |
 | Presentation and understanding | 10 | Demonstrate, explain the code, make a small change and answer a question. |
 
-Partial credit applies independently. You can earn **100/100** using the starter, a simple text menu or Gradio. A manual check is enough. No required charts, database, AI service, original extension or student-written automated tests.
+F1–F8 total **65 points**. Python, usability, documentation and the presentation total **35**. Each area earns credit separately. You can earn **100/100** with the starter, a simple text menu or Gradio. Manual verification is enough. Charts, databases, AI services, extensions and automated tests are optional.
 
 ### Optional bonus · up to 15 points
 
