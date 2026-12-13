@@ -84,7 +84,7 @@ The books: [Python for Everybody (PY4E)](https://www.py4e.com/book) · [Think Py
 
 ## R6 · Code written by AI
 
-*From [Week 7 · Your own app: data, files and order](notebooks/Week_07.ipynb).*
+*From [Week 7 · Files, modules and your first Gradio app](notebooks/Week_07.ipynb).*
 
 **The concept:** How far can you trust code that an AI writes? How do you **test** it?
 

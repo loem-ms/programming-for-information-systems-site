@@ -63,8 +63,8 @@ Read this table as a journey that starts with the paper notebook. In Week 1 you 
 | 4 | [Functions you can trust · Your first files · **Midterm**](notebooks/Week_04.ipynb) | `def`, `return`, docstrings, `assert` tests, creating `.py` files | `rules.py`, `records.py` (`open_portions`) | rule constants in `rules.py` |
 | 5 | [Checking input](notebooks/Week_05.ipynb) | string methods, `int()`, exceptions, `try`/`except`, an error list, returning two values | `data_model.py`: `clean_offer` | limits and required fields |
 | 6 | [Lifecycles](notebooks/Week_06.ipynb) | dict of lists, `in`, `.get()`, `while` loops, reading a class | `lifecycle.py`: `ALLOWED_MOVES`, `can_move` | whether approval is required |
-| 7 | [Your own app: data, files and order](notebooks/Week_07.ipynb) | list of dicts review, files (`open`, `with`, `"w"` vs `"a"`, JSON), `sorted` with a key, slices, counting into a dict | `my_app/logic.py`: rules, saving, sorting, public rows, summary | named constants in `logic.py` |
-| 8 | [Modules, menus and a browser screen](notebooks/Week_08.ipynb) | imports, menu loops, callbacks | Finish the public menu and a Gradio button using the same rules. | Choose an interface. |
+| 7 | [Files, modules and your first Gradio app](notebooks/Week_07.ipynb) | text files, JSON, modules, import | Connect earlier files and build a Gradio board. | What survives restart? |
+| 8 | [Build an interactive app](notebooks/Week_08.ipynb) | Gradio callbacks, validation, sorting and counting | Add, find, change and reload an offer. | Choose a screen. |
 | 9 | [Review and build studio](notebooks/Week_09.ipynb) *(no sessions)* | Follow one change, then compare two urgency thresholds | choose Track A or Track B, write the **charter**, build studio (**CP1–CP3**) | three decisions for your Final |
 | 10 | [Finish, report and Demo day](notebooks/Week_10.ipynb) *(no sessions)* | clean run, `tests.py`, verification log | finish your app, `README.md`, **code freeze**, **Demo day** | — |
 

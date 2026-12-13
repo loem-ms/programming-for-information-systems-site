@@ -63,8 +63,8 @@
 | 4 | [Functions ដែលអាចទុកចិត្តបាន · file ដំបូងរបស់អ្នក · **Midterm**](notebooks/Week_04.ipynb) | `def`, `return`, docstring, តេស្ត (test) ដោយ `assert`, ការបង្កើត file `.py` | `rules.py`, `records.py` (`open_portions`) | តម្លៃថេរវិធានក្នុង `rules.py` |
 | 5 | [ការពិនិត្យ input](notebooks/Week_05.ipynb) | method របស់ string, `int()`, exception, `try`/`except`, បញ្ជី error, ការ return តម្លៃពីរ | `data_model.py`: `clean_offer` | កម្រិតកំណត់ និង field ដែលត្រូវតែមាន |
 | 6 | [Lifecycle](notebooks/Week_06.ipynb) | dict នៃ list, `in`, `.get()`, `while` loop, ការអាន class មួយ | `lifecycle.py`: `ALLOWED_MOVES`, `can_move` | តើត្រូវការការអនុម័តឬអត់ |
-| 7 | [កម្មវិធីផ្ទាល់ខ្លួនរបស់អ្នក៖ ទិន្នន័យ file និងលំដាប់](notebooks/Week_07.ipynb) | រំលឹក list នៃ dict, file (`open`, `with`, `"w"` ធៀបនឹង `"a"`, JSON), `sorted` ជាមួយ key, slice, ការរាប់ដោយប្រើ dict | `my_app/logic.py`: វិធាន, ការរក្សាទុក, ការតម្រៀប, ជួរទិន្នន័យសាធារណៈ, សេចក្ដីសង្ខេប | តម្លៃថេរមានឈ្មោះក្នុង `logic.py` |
-| 8 | [Module, menu និងអេក្រង់លើ browser](notebooks/Week_08.ipynb) | import, loop និង callback | បញ្ចប់ menu សាធារណៈ និងប៊ូតុង Gradio ដោយប្រើវិធានដដែល។ | ជ្រើសរើសអេក្រង់។ |
+| 7 | [ឯកសារ Module និងកម្មវិធី Gradio ដំបូង](notebooks/Week_07.ipynb) | ឯកសារអត្ថបទ JSON និង import | ភ្ជាប់ឯកសារចាស់ និងបង្កើតក្តារ Gradio | អ្វីនៅសល់ក្រោយ restart? |
+| 8 | [បង្កើតកម្មវិធីអន្តរកម្ម](notebooks/Week_08.ipynb) | Gradio callback ការផ្ទៀងផ្ទាត់ តម្រៀប និងរាប់ | បន្ថែម ស្វែងរក កែ និងអានសំណើឡើងវិញ | ជ្រើសអេក្រង់។ |
 | 9 | [រំលឹកមេរៀន និងវគ្គសាងសង់ (build studio)](notebooks/Week_09.ipynb) *(គ្មានវគ្គតូច)* | តាមដានការកែប្រែ និងប្រៀបធៀបកម្រិតបន្ទាន់ពីរ | ជ្រើស Track A ឬ Track B, សរសេរ **ផែនការគម្រោងខ្លី (charter)**, វគ្គសាងសង់ (**CP1–CP3**) | ការសម្រេចចិត្តបីសម្រាប់ Final របស់អ្នក |
 | 10 | [បញ្ចប់ របាយការណ៍ និងថ្ងៃបង្ហាញ (Demo day)](notebooks/Week_10.ipynb) *(គ្មានវគ្គតូច)* | clean run, `tests.py`, កំណត់ត្រាការផ្ទៀងផ្ទាត់ | បញ្ចប់កម្មវិធីរបស់អ្នក, `README.md`, **បិទការកែប្រែកូដ (code freeze)**, **ថ្ងៃបង្ហាញ (Demo day)** | — |
 
