@@ -1,5 +1,7 @@
 # Your own PC · Virtual environment setup
 
+**Class route.** Start in Week 7 with a Gradio board in Colab. In Week 8, download the ZIP, extract it and open a terminal in the folder containing `my_app/`. Run `python my_app/screen.py`. Close with Ctrl+C before changing screens. The text menu is optional. Use only fictional data.
+
 You can take the whole course in **Google Colab** (the default, in your browser, with nothing to install) or **on your own PC**. This page walks you through setting up your own PC step by step, using a small **virtual environment (`venv`)** that needs no administrator rights.
 
 You do not have to decide once for the whole semester. You can start in Colab and move your folder to your PC later, or move it back.

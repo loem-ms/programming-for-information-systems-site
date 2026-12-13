@@ -49,11 +49,11 @@
           },
           {
             "file": "content/notebooks/Week_07.ipynb",
-            "title": "Week 7 · Your own app: data, files and order"
+            "title": "Week 7 · Files, modules and your first Gradio app"
           },
           {
             "file": "content/notebooks/Week_08.ipynb",
-            "title": "Week 8 · Modules, menus and a browser screen"
+            "title": "Week 8 · Build an interactive app"
           },
           {
             "file": "content/notebooks/Week_09.ipynb",
@@ -167,11 +167,11 @@
               },
               {
                 "file": "content/km/notebooks/Week_07.ipynb",
-                "title": "សប្ដាហ៍ទី 7 · កម្មវិធីផ្ទាល់ខ្លួនរបស់អ្នក៖ ទិន្នន័យ file និងលំដាប់"
+                "title": "សប្ដាហ៍ទី 7 · ឯកសារ Module និងកម្មវិធី Gradio ដំបូង"
               },
               {
                 "file": "content/km/notebooks/Week_08.ipynb",
-                "title": "សប្ដាហ៍ទី 8 · Module, menu និងអេក្រង់លើ browser"
+                "title": "សប្ដាហ៍ទី 8 · បង្កើតកម្មវិធីអន្តរកម្ម"
               },
               {
                 "file": "content/km/notebooks/Week_09.ipynb",

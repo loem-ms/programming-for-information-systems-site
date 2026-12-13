@@ -365,6 +365,7 @@ def run_notebook(path):
         with tempfile.TemporaryDirectory() as folder:
             run_folder = os.path.realpath(folder)
             os.chdir(folder)
+            sys.path.insert(0, run_folder)  # Jupyter includes its working directory for import.
             try:
                 for number, cell in enumerate(notebook["cells"]):
                     if cell["cell_type"] != "code" or "ui" in cell.get("metadata", {}).get("tags", []):
