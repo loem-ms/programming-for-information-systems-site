@@ -53,7 +53,8 @@ The single-user starter runs in Colab or locally with Gradio. From the parent fo
 
 | File | Provided | Your work |
 |---|---|---|
-| app.py | Form and click handler | Adapt labels, fields and outputs |
+| app.py | Form, actions and table | Adapt the title, fields, column names and units to your topic |
+| views.py | Layout and feedback styles | Use as provided |
 | records.py | ID, find and add | Plan edit and removal by ID |
 | rules.py | Blank name and integer checks | Choose valid values for your topic |
 | storage.py and data.json | Load and save a list | Prepare five fictional rows |
@@ -61,6 +62,8 @@ The single-user starter runs in Colab or locally with Gradio. From the parent fo
 | README.md | Prompts | Record your design and run steps |
 
 An empty list is normal on the first run. Launch Gradio in the notebook. Choose **Add**, enter Lunch and `5000`, then click **Run**. Note the ID in **Saved records**. Try a blank item. Choose **List → Run** and confirm the rejected row is absent. Close and reopen the app, then check the ID again. Adapt this example to your topic.
+
+Choose an action first. **Add** asks for item and amount. **Edit** also needs the ID. For **Remove**, enter the same ID twice. **List** reads the saved table. At M3, Add and List work. The other actions, Report and Suggested action can still show prompts for Week 9. Complete the range check in `rules.py` for your topic. A valid purchase that exceeds a budget should still be saved.
 
 **My first version** · A saved ID … A rejected value … What I found after restart …
 
