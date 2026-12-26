@@ -7,7 +7,7 @@ The course assesses what you **understand, build, test and explain**. The weight
 | Participation | 10% | Taking part in class activities and the weekly reflection form |
 | Six research tasks | 30% | 5% each: what you read or found, a concrete example, a check, and your own reasoning |
 | Individual midterm (Week 4) | 30% | Reading, writing and testing code; judging AI code; explaining a decision |
-| Final project (Weeks 7–10) | 30% | Individual app, F1–F8, design, README and demo |
+| Final project (Weeks 7–10) | 30% | Individual app (50), report (40) and presentation (10) |
 | **Total** | **100%** | |
 
 **Submit** by email to [submit.progmis@gmail.com](mailto:submit.progmis@gmail.com), unless the instructor announces another route. Keep your own copy of everything you submit.
@@ -72,20 +72,23 @@ Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual sys
 
 | Area | Points | Evidence for full credit |
 |---|---:|---|
-| F1 Create | 8 | Add a valid row with a unique ID. |
-| F2 Read | 8 | List saved records with clear labels. |
-| F3 Update | 8 | Change only the selected record. Keep its ID. |
-| F4 Delete or cancel | 8 | Remove or cancel the chosen row. Explain its effect on the report. |
-| F5 Persistence | 8 | Reopen the saved records after restarting. |
-| F6 Validation | 7 | Explain a rejected input and preserve the data. |
-| F7 Business rule | 8 | Apply one rule to valid data and show its effect. |
-| F8 Reporting | 10 | Calculate one correct measure with units and explain a decision. |
-| Python | 10 | Use readable names and reusable functions. Keep rules separate from controls. |
-| Usability | 5 | A user can complete the main task and see the result. |
-| Proposal, design and README | 10 | Identify a user, data and workflow. Document feedback, startup and checks. |
-| Presentation and understanding | 10 | Demonstrate, explain the code, make a small change and answer a question. |
+| F1 Create | 5 | Add a valid row with a unique ID. |
+| F2 Read | 5 | List saved records with clear labels. |
+| F3 Update | 5 | Change only the selected record. Keep its ID. |
+| F4 Delete or cancel | 5 | Remove or cancel the chosen row. Explain its effect on the report. |
+| F5 Persistence | 5 | Reopen the saved records after restarting. |
+| F6 Validation | 5 | Explain a rejected input and preserve the data. |
+| F7 Business rule | 5 | Apply one rule to valid data and show its effect. |
+| F8 Reporting | 7 | Calculate one correct measure with units and explain a decision. |
+| Python | 5 | Use readable names and reusable functions. Keep rules separate from controls. |
+| Usability | 3 | A user can complete the main task and see the result. |
+| Report: motivation and problem | 8 | Say who the user is, what goes wrong now and what they must decide. |
+| Report: design | 8 | Explain the screen, the path from a click to a saved record and one choice. |
+| Report: information | 8 | Say what one record holds, why each value is needed and what is left out. |
+| Report: discussion | 16 | Argue with evidence from tests whether the problem is solved. Name what is missing. |
+| Presentation and understanding | 10 | Show slides and the running app, and answer a question about the code. |
 
-F1–F8 total **65 points**. Python, usability, documentation and the presentation total **35**. Each area earns credit separately. You can earn **100/100** with the starter, a simple text menu or Gradio. Manual verification is enough. Charts, databases, AI services, extensions and automated tests are optional.
+The app is worth **50 points**, the report **40** and the presentation **10**. Each area earns credit separately. You can earn **100/100** with the starter, a simple text menu or Gradio. Manual verification is enough. Charts, databases, AI services, extensions and automated tests are optional.
 
 ### Optional bonus · up to 15 points
 

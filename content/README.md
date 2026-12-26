@@ -22,8 +22,8 @@ A campus volunteer team needs to collect food before time runs out. Learn each P
 - **Week 6 · [Lifecycles](notebooks/Week_06.ipynb)** · Lookups, totals and state changes · Connect four modules for one offer · Which changes are allowed?
 - **Week 7 · [Files, modules and your first Gradio app](notebooks/Week_07.ipynb)** · Files, CRUD and direct imports · Register and save an offer using Gradio · Research 6 and one-page proposal
 - **Week 8 · [Finish FoodBridge and start your project](notebooks/Week_08.ipynb)** · Review ideas and integrate the app · Finish FoodBridge, then spend 90 minutes on your system · First working version
-- **Week 9 · [Develop your own system](notebooks/Week_09.ipynb)** · Build, review and improve · Demonstrate F1–F8 and test with a partner · Finish the README and rehearse
-- **Week 10 · [Deliver and present](notebooks/Week_10.ipynb)** · Verify a clean start · Submit one ZIP by 1:40 · Present from 1:50 to 4:30
+- **Week 9 · [Develop your own system](notebooks/Week_09.ipynb)** · Build, review and improve · Finish steps 6 to 9 and test with a partner · Begin the report
+- **Week 10 · [Deliver and present](notebooks/Week_10.ipynb)** · Finish the report and slides · Send three files by 1:40 · Present from 1:50 to 4:30
 
 ## Start here
 
@@ -70,7 +70,7 @@ A campus volunteer team needs to collect food before time runs out. Learn each P
 - [Assessment](ASSESSMENT.md): how you are graded, and the rules for AI tools
 - [Research tasks](RESEARCH.md): the six short research tasks and when they are shared
 - [Sample answers](SAMPLE_ANSWERS.md): full-mark sample answers to the research tasks, to read after you submit
-- [Final project](FINAL_PROJECT.md) · Choose expenses, tasks, inventory or a problem of your own. A simple working application, manual checks, a clear README and a demonstration can earn 100/100. Optional improvements can earn up to 15 bonus points.
+- [Final project](FINAL_PROJECT.md) · Choose expenses, tasks, inventory or a problem of your own. Hand in a report of up to five pages, your app as a ZIP and a few slides. A simple working app can earn full marks. Optional improvements can earn up to 15 bonus points.
 - [Free Python & programming reading](COURSE_LINKS.md): optional free online books (PY4E, Automate the Boring Stuff, Think Python) and Python Tutor
 - [Instructor](INSTRUCTOR.md) · [Questions and help](CONTRIBUTING.md)
 
