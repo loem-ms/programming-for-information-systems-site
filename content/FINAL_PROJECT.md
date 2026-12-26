@@ -13,7 +13,7 @@ You will make a small app that keeps a list and helps one person decide somethin
 
 ## What to hand in
 
-Send three files in one email to the [course submission address](COURSE_LINKS.md) by 1:40 from the start of the Week 10 class.
+Send three files in one email to the [course submission address](COURSE_LINKS.md) by 1:40 from the start of the Week 10 class. The same rules fit on one page: [What to hand in (PDF)](/downloads/Final_Hand_In.pdf).
 
 | File | What it is |
 |---|---|
