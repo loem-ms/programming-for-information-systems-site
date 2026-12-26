@@ -66,7 +66,7 @@ Midterm ពិនិត្យ **ការយល់ដឹង** ពីសប្ដ
 
 ## Final project (30%)
 
-សប្ដាហ៍ទី 1–8 បង្កើត Campus FoodBridge ក្នុង `my_foodbridge/`។ ចាប់ផ្ដើមគម្រោងផ្ទាល់ខ្លួនសម្រាប់បញ្ហាផ្សេងនៅទី 7។ ប្រើ Final Project notebook ដដែល និងរក្សាកូដនិងទិន្នន័យក្នុង `my_project/`។ [Final project](FINAL_PROJECT.md)
+សប្ដាហ៍ទី 1–8 បង្កើត Campus FoodBridge ក្នុង `my_foodbridge/`។ ចាប់ផ្ដើមគម្រោងផ្ទាល់ខ្លួនសម្រាប់បញ្ហាផ្សេងនៅទី 7។ ប្រើ Final Project notebook ដដែល និងរក្សាកូដនិងទិន្នន័យក្នុង `final_project/`។ [Final project](FINAL_PROJECT.md)
 
 ### សំណើវាយតម្លៃ · ពិន្ទុគោល 100
 

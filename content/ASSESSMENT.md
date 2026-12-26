@@ -66,7 +66,7 @@ After you submit, a short **2–3 minute oral check**: the instructor asks about
 
 ## Final project (30%)
 
-Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual system for a different problem in Week 7. Keep one Final Project notebook and use `my_project/` for your own code and data. [Final project](FINAL_PROJECT.md)
+Weeks 1–8 build Campus FoodBridge in `my_foodbridge/`. Start an individual system for a different problem in Week 7. Keep one Final Project notebook and use `final_project/` for your own code and data. [Final project](FINAL_PROJECT.md)
 
 ### Proposed assessment · 100 base points
 

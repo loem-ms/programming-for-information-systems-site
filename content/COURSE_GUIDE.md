@@ -58,7 +58,7 @@ Use the principles to explain a choice. For example, omitting a unit can make a 
 | Weeks 1–3 | Your weekly notebooks, especially the functions from Weeks 2 and 3 | Drive or one course folder on your PC |
 | Weeks 4–6 | `rules.py` and `records.py`, then `data_model.py` and `lifecycle.py` | One `my_foodbridge/` folder |
 | Weeks 7–8 | The same folder, now with a screen, actions, storage and a report | `my_foodbridge/` |
-| Weeks 7–10 | One [Final Project notebook](notebooks/Final_Project.ipynb) for planning and review, plus the individual app | `my_project/` for your own code, fictional data and README |
+| Weeks 7–10 | One [Final Project notebook](notebooks/Final_Project.ipynb) for planning and review, plus the individual app | `final_project/` for your own code, fictional data and README |
 
 | Week | Topic | Focus | Practical work | Decision or deliverable |
 |---|---|---|---|---|
