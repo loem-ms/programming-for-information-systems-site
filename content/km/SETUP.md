@@ -42,7 +42,7 @@
 | ទី 1–3 | notebook ប្រចាំសប្ដាហ៍ ជាពិសេស function ទី 2 និង 3 | Drive ឬថតមុខវិជ្ជាលើកុំព្យូទ័រ |
 | ទី 4–6 | `rules.py` និង `records.py` បន្ទាប់មក `data_model.py` និង `lifecycle.py` | ថត `my_foodbridge/` តែមួយ |
 | ទី 7–8 | ថតដដែល បន្ថែមអេក្រង់ សកម្មភាព ការរក្សា និងរបាយការណ៍ | `my_foodbridge/` |
-| ទី 7–10 | [Final Project notebook](notebooks/Final_Project.ipynb) តែមួយសម្រាប់គម្រោង និងការពិនិត្យ រួមនឹងកម្មវិធីផ្ទាល់ខ្លួន | `my_project/` សម្រាប់កូដ ទិន្នន័យប្រឌិត និង README |
+| ទី 7–10 | [Final Project notebook](notebooks/Final_Project.ipynb) តែមួយសម្រាប់គម្រោង និងការពិនិត្យ រួមនឹងកម្មវិធីផ្ទាល់ខ្លួន | `final_project/` សម្រាប់កូដ ទិន្នន័យប្រឌិត និង README |
 
 **ទី 4–8** ប្រើ cell រៀបចំថតពេលដល់ករណីសិក្សា។ ទីមួយភ្ជាប់ថត។ ទីពីររក្សា file ចាស់ និងបន្ថែម file ដែលខ្វះ។ បើក editor រក្សាទុកការកែ រួចដំណើរការ Check។ បើនៅមាន TODO អ្នកត្រូវបំពេញបន្ត។
 

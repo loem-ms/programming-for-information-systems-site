@@ -13,7 +13,7 @@ You do not have to decide once for the whole semester. You can start in Colab an
 | **Install needed** | Nothing — only a web browser and a Google account | Python 3.10+ and one course folder (about 10 minutes once) |
 | **Internet** | Needed while you work | Needed once to install; after that, everything runs offline |
 | FoodBridge | MyDrive/my_foodbridge | my_foodbridge |
-| Final | MyDrive/my_project | my_project |
+| Final | MyDrive/final_project | final_project |
 | UI | Gradio | Gradio, CLI, Streamlit, tkinter |
 
 
@@ -179,10 +179,10 @@ Choose one command. Stop with Ctrl+C before switching.
 
 ```text
 python -m my_foodbridge.screen
-python -m my_project.app
+python -m final_project.app
 ```
 
-The supplied projects use Gradio. If you create your own CLI or tkinter program, give its command in README.md. For a custom Streamlit screen, use `streamlit run my_project/app.py` and adapt imports to its file layout. Use fictional data only.
+The supplied projects use Gradio. If you create your own CLI or tkinter program, give its command in README.md. For a custom Streamlit screen, use `streamlit run final_project/app.py` and adapt imports to its file layout. Use fictional data only.
 
 [Final Project](FINAL_PROJECT.md)
 

@@ -13,7 +13,7 @@
 | **អ្វីដែលត្រូវដំឡើង** | គ្មានទេ — ត្រូវការតែ web browser និងគណនី Google មួយប៉ុណ្ណោះ | Python 3.10+ និង folder វគ្គសិក្សាមួយ (ប្រហែល 10 នាទី ធ្វើតែម្ដងគត់) |
 | **Internet** | ត្រូវការនៅពេលអ្នកកំពុងធ្វើការ | ត្រូវការតែម្ដងពេលដំឡើង · បន្ទាប់ពីនោះ អ្វីៗទាំងអស់ដំណើរការដោយគ្មាន internet (offline) |
 | FoodBridge | MyDrive/my_foodbridge | my_foodbridge |
-| Final | MyDrive/my_project | my_project |
+| Final | MyDrive/final_project | final_project |
 | UI | Gradio | Gradio, CLI, Streamlit, tkinter |
 
 
@@ -179,10 +179,10 @@ Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 
 ```text
 python -m my_foodbridge.screen
-python -m my_project.app
+python -m final_project.app
 ```
 
-គំរូប្រើ Gradio។ សម្រាប់ CLI ឬ tkinter សរសេរពាក្យបញ្ជាក្នុង README.md។ សម្រាប់ Streamlit អាចប្រើ `streamlit run my_project/app.py` និងកែ import តាមថត។ ប្រើទិន្នន័យប្រឌិត។
+គំរូប្រើ Gradio។ សម្រាប់ CLI ឬ tkinter សរសេរពាក្យបញ្ជាក្នុង README.md។ សម្រាប់ Streamlit អាចប្រើ `streamlit run final_project/app.py` និងកែ import តាមថត។ ប្រើទិន្នន័យប្រឌិត។
 
 [Final Project](FINAL_PROJECT.md)
 

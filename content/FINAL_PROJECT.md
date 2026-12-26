@@ -67,10 +67,6 @@ Think of a list someone keeps on paper or in a phone. What do they need to decid
 
 You can use your own idea. Each record needs one name and one whole number. The other values are up to you.
 
-## If you have already started
-
-An app from the earlier notebook still works and is marked in the same way. The set up cell does not change it. Finish it, or run `move_to_new_steps()` to start the ten steps with the same records. Your earlier app is then kept in a second folder.
-
 ## Test the app
 
 You do not need to write automatic tests. Do these by hand and write down what you see.
