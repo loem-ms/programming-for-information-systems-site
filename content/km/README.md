@@ -22,8 +22,8 @@
 - **សប្ដាហ៍ទី 6 · [Lifecycle](notebooks/Week_06.ipynb)** · ការស្វែងរក ផលបូក និងស្ថានភាព · ភ្ជាប់ module បួនសម្រាប់សំណើមួយ · អាចប្ដូរអ្វីខ្លះ?
 - **សប្ដាហ៍ទី 7 · [ឯកសារ Module និងកម្មវិធី Gradio ដំបូង](notebooks/Week_07.ipynb)** · ឯកសារ CRUD និង import · ចុះបញ្ជី និងរក្សាសំណើតាម Gradio · Research 6 និងសំណើមួយទំព័រ
 - **សប្ដាហ៍ទី 8 · [បញ្ចប់ FoodBridge និងចាប់ផ្ដើមគម្រោងផ្ទាល់ខ្លួន](notebooks/Week_08.ipynb)** · ពិនិត្យគំនិត និងភ្ជាប់កម្មវិធី · បញ្ចប់ FoodBridge រួចអនុវត្តគម្រោងខ្លួន 90 នាទី · កំណែដំបូង
-- **សប្ដាហ៍ទី 9 · [អភិវឌ្ឍប្រព័ន្ធផ្ទាល់ខ្លួន](notebooks/Week_09.ipynb)** · អនុវត្ត ពិនិត្យ និងកែលម្អ · បញ្ចប់ជំហានទី 6 ដល់ទី 9 និងសាកជាគូ · ចាប់ផ្ដើមរបាយការណ៍ PDF
-- **សប្ដាហ៍ទី 10 · [ប្រគល់ និងបង្ហាញ](notebooks/Week_10.ipynb)** · បញ្ចប់របាយការណ៍ PDF និង slide · ផ្ញើ file បីមុន 1:40 · បង្ហាញពី 1:50 ដល់ 4:30
+- **សប្ដាហ៍ទី 9 · [អភិវឌ្ឍប្រព័ន្ធផ្ទាល់ខ្លួន](notebooks/Week_09.md)** · អនុវត្ត ពិនិត្យ និងកែលម្អ · បញ្ចប់ជំហានទី 6 ដល់ទី 9 និងសាកជាគូ · ចាប់ផ្ដើមរបាយការណ៍ PDF
+- **សប្ដាហ៍ទី 10 · [ប្រគល់ និងបង្ហាញ](notebooks/Week_10.md)** · បញ្ចប់របាយការណ៍ PDF និង slide · ផ្ញើ file បីមុន 1:40 · បង្ហាញពី 1:50 ដល់ 4:30
 
 ## ចាប់ផ្ដើមនៅទីនេះ
 
@@ -46,8 +46,8 @@
 | **6** · Lifecycle | ទប់ស្កាត់កុំឱ្យកើតស្ថានភាពខុស | [Notebook](notebooks/Week_06.ipynb) | [PDF](/slides/km/Week_06_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_06.ipynb) | [.ipynb](/downloads/km/Week_06.ipynb) |
 | **7** · ឯកសារ Module និងកម្មវិធី Gradio ដំបូង | កុំឱ្យបាត់បង់ទិន្នន័យ | [Notebook](notebooks/Week_07.ipynb) | [PDF](/slides/km/Week_07_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_07.ipynb) | [.ipynb](/downloads/km/Week_07.ipynb) |
 | **8** · បញ្ចប់ FoodBridge និងចាប់ផ្ដើមគម្រោងផ្ទាល់ខ្លួន | បំបែកអ្វីដែលប្រែប្រួល ចេញពីអ្វីដែលនៅដដែល | [Notebook](notebooks/Week_08.ipynb) | [PDF](/slides/km/Week_08_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_08.ipynb) | [.ipynb](/downloads/km/Week_08.ipynb) |
-| **9** · អភិវឌ្ឍប្រព័ន្ធផ្ទាល់ខ្លួន | សាកជាមួយអ្នកប្រើ | [Notebook](notebooks/Week_09.ipynb) | [PDF](/slides/km/Week_09_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_09.ipynb) | [.ipynb](/downloads/km/Week_09.ipynb) |
-| **10** · ប្រគល់ និងបង្ហាញ | ផ្ទៀងផ្ទាត់ មុននឹងទុកចិត្ត | [Notebook](notebooks/Week_10.ipynb) | [PDF](/slides/km/Week_10_Slides.pdf) | [![Open in Colab](../assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/km/Week_10.ipynb) | [.ipynb](/downloads/km/Week_10.ipynb) |
+| **9** · អភិវឌ្ឍប្រព័ន្ធផ្ទាល់ខ្លួន | សាកជាមួយអ្នកប្រើ | [ទំព័រ](notebooks/Week_09.md) | [PDF](/slides/km/Week_09_Slides.pdf) | — | — |
+| **10** · ប្រគល់ និងបង្ហាញ | ផ្ទៀងផ្ទាត់ មុននឹងទុកចិត្ត | [ទំព័រ](notebooks/Week_10.md) | [PDF](/slides/km/Week_10_Slides.pdf) | — | — |
 
 **មុននឹងកែ notebook ក្នុង Colab: ចុចលើពាក្យ Copy to Drive (ឬ ចូលទៅកាន់ File រួចចុច Save a copy in Drive)។** ទី 1–3 ប្រើតែ notebook។ ចាប់ផ្ដើមថតគម្រោងនៅទី 4។ [FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) ជាឯកសារយោងស្រេចចិត្ត (ដាក់ `LANGUAGE = "km"` ក្នុង `my_settings.py` ដើម្បីឃើញអេក្រង់ជាភាសាខ្មែរ)។
 

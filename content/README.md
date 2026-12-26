@@ -22,8 +22,8 @@ A campus volunteer team needs to collect food before time runs out. Learn each P
 - **Week 6 · [Lifecycles](notebooks/Week_06.ipynb)** · Lookups, totals and state changes · Connect four modules for one offer · Which changes are allowed?
 - **Week 7 · [Files, modules and your first Gradio app](notebooks/Week_07.ipynb)** · Files, CRUD and direct imports · Register and save an offer using Gradio · Research 6 and one-page proposal
 - **Week 8 · [Finish FoodBridge and start your project](notebooks/Week_08.ipynb)** · Review ideas and integrate the app · Finish FoodBridge, then spend 90 minutes on your system · First working version
-- **Week 9 · [Develop your own system](notebooks/Week_09.ipynb)** · Build, review and improve · Finish steps 6 to 9 and test with a partner · Begin the report
-- **Week 10 · [Deliver and present](notebooks/Week_10.ipynb)** · Finish the report and slides · Send three files by 1:40 · Present from 1:50 to 4:30
+- **Week 9 · [Develop your own system](notebooks/Week_09.md)** · Build, review and improve · Finish steps 6 to 9 and test with a partner · Begin the report
+- **Week 10 · [Deliver and present](notebooks/Week_10.md)** · Finish the report and slides · Send three files by 1:40 · Present from 1:50 to 4:30
 
 ## Start here
 
@@ -46,8 +46,8 @@ A campus volunteer team needs to collect food before time runs out. Learn each P
 | **6** · Lifecycles | Make wrong states hard to reach | [Notebook](notebooks/Week_06.ipynb) | [PDF](/slides/Week_06_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_06.ipynb) | [.ipynb](/downloads/Week_06.ipynb) |
 | **7** · Files, modules and your first Gradio app | Never lose data | [Notebook](notebooks/Week_07.ipynb) | [PDF](/slides/Week_07_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_07.ipynb) | [.ipynb](/downloads/Week_07.ipynb) |
 | **8** · Finish FoodBridge and start your project | Separate what changes from what stays | [Notebook](notebooks/Week_08.ipynb) | [PDF](/slides/Week_08_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_08.ipynb) | [.ipynb](/downloads/Week_08.ipynb) |
-| **9** · Develop your own system | Test with a user | [Notebook](notebooks/Week_09.ipynb) | [PDF](/slides/Week_09_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_09.ipynb) | [.ipynb](/downloads/Week_09.ipynb) |
-| **10** · Deliver and present | Verify before you trust | [Notebook](notebooks/Week_10.ipynb) | [PDF](/slides/Week_10_Slides.pdf) | [![Open in Colab](assets/badges/colab-badge.svg)](https://colab.research.google.com/github/loem-ms/programming-for-information-systems-site/blob/main/content/downloads/Week_10.ipynb) | [.ipynb](/downloads/Week_10.ipynb) |
+| **9** · Develop your own system | Test with a user | [Page](notebooks/Week_09.md) | [PDF](/slides/Week_09_Slides.pdf) | — | — |
+| **10** · Deliver and present | Verify before you trust | [Page](notebooks/Week_10.md) | [PDF](/slides/Week_10_Slides.pdf) | — | — |
 
 **Before you edit a notebook in Colab: click Copy to Drive (or File → Save a copy in Drive).** Weeks 1–3 use only notebook cells. Start your project folder in Week 4. The [FoodBridge kit ZIP](/downloads/foodbridge_kit.zip) is an optional reference. Your workshop files live in `my_foodbridge/`.
 

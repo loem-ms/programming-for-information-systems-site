@@ -70,8 +70,8 @@ Use the principles to explain a choice. For example, omitting a unit can make a 
 | 6 | [Lifecycles](notebooks/Week_06.ipynb) | Lookups, totals and state changes | Connect four modules for one offer | Which changes are allowed? |
 | 7 | [Files, modules and your first Gradio app](notebooks/Week_07.ipynb) | Files, CRUD and direct imports | Register and save an offer using Gradio | Research 6 and one-page proposal |
 | 8 | [Finish FoodBridge and start your project](notebooks/Week_08.ipynb) | Review ideas and integrate the app | Finish FoodBridge, then spend 90 minutes on your system | First working version |
-| 9 | [Develop your own system](notebooks/Week_09.ipynb) | Build, review and improve | Finish steps 6 to 9 and test with a partner | Begin the report |
-| 10 | [Deliver and present](notebooks/Week_10.ipynb) | Finish the report and slides | Send three files by 1:40 | Present from 1:50 to 4:30 |
+| 9 | [Develop your own system](notebooks/Week_09.md) | Build, review and improve | Finish steps 6 to 9 and test with a partner | Begin the report |
+| 10 | [Deliver and present](notebooks/Week_10.md) | Finish the report and slides | Send three files by 1:40 | Present from 1:50 to 4:30 |
 
 ## How a week works
 
